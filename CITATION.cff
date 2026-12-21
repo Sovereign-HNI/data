@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Sovereign HNI — open tax and residency data"
+authors:
+  - name: "Sovereign HNI"
+    website: "https://sovereignhni.com"
+license: CC-BY-4.0
+url: "https://sovereignhni.com"
+repository-code: "https://github.com/Sovereign-HNI/data"
+type: dataset

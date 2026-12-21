@@ -1,0 +1,15 @@
+{
+  "exported": "2026-12-21",
+  "source_revision": "824c4e307",
+  "licence": "CC BY 4.0 \u2014 credit: Sovereign HNI (sovereignhni.com)",
+  "tax_countries": 165,
+  "tax_sources": 3125,
+  "tax_sources_primary": 2136,
+  "tax_examples": 18,
+  "fx": {
+    "source": "https://open.er-api.com/v6/latest/USD",
+    "provider": "ExchangeRate-API (open access), the same feed as the app's daily FX job",
+    "date": "2026-11-12"
+  },
+  "residency_countries": 165
+}

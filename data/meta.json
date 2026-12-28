@@ -1,10 +1,10 @@
 {
-  "exported": "2026-12-21",
-  "source_revision": "824c4e307",
+  "exported": "2026-12-28",
+  "source_revision": "507835591",
   "licence": "CC BY 4.0 \u2014 credit: Sovereign HNI (sovereignhni.com)",
   "tax_countries": 165,
-  "tax_sources": 3125,
-  "tax_sources_primary": 2136,
+  "tax_sources": 3163,
+  "tax_sources_primary": 2161,
   "tax_examples": 18,
   "fx": {
     "source": "https://open.er-api.com/v6/latest/USD",

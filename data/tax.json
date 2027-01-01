@@ -191,7 +191,7 @@
    "slug": "dz",
    "name": "Algeria",
    "currency": "DZD",
-   "taxYear": 2025,
+   "taxYear": 2026,
    "basis": "worldwide",
    "rates": {
     "wages": 0.4085,
@@ -215,15 +215,15 @@
    "secondaryPublishers": [
     "KPMG"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Algerian Republic / Secretariat General of Government",
     "Direction générale des impôts (DGI)",
     "Algerian Republic / SGG",
-    "Government Algeria — DGI"
+    "KPMG"
    ],
    "schedule": {
     "rate": 0.35,
@@ -240,9 +240,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
    "primarySources": 6,
    "sources": [
@@ -250,49 +250,49 @@
      "label": "Law 25-17 of 14 December 2025, finance law 2026; JO 88",
      "url": "https://www.joradp.dz/FTP/jo-francais/2025/F2025088.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "IRG – Traitements et salaires",
      "url": "https://www.mfdgi.gov.dz/fr/particuliers/irg-traitements-et-salaires",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Executive decree 15-236 of 3 September 2015; JO 49 p.7",
      "url": "https://www.joradp.dz/FTP/jo-francais/2015/F2015049.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Law 25-10 of 24 July 2025; JO 48 pp.7,12",
      "url": "https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025048.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "KPMG",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/dz/pdf/insights/guide-investir-en-alg%C3%A9rie-2026-en.pdf.coredownload.inline.pdf",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "KPMG Guide to Investing in Algeria 2026, employee social contributions",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/dz/pdf/insights/guide-investir-en-alg%C3%A9rie-2026-en.pdf.coredownload.inline.pdf",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Government Algeria — DGI",
      "url": "https://mfdgi.gov.dz/particuliers/irg-revenu-foncier-provenant-des-proprietes-baties-et-non-baties-louees-ar",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "DGI Algérie - Impôt sur la fortune (ISF), current progressive table",
      "url": "https://www.mfdgi.gov.dz/fr/particuliers/impot-sur-la-fortune",
      "tier": "primary",
-     "retrieved": "2026-12-15"
-    },
-    {
-     "label": "KPMG",
-     "url": "https://assets.kpmg.com/content/dam/kpmgsites/dz/pdf/insights/guide-investir-en-alg%C3%A9rie-2026-en.pdf.coredownload.inline.pdf",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
-    },
-    {
-     "label": "KPMG",
-     "url": "https://assets.kpmg.com/content/dam/kpmgsites/dz/pdf/insights/guide-investir-en-alg%C3%A9rie-2026-en.pdf.coredownload.inline.pdf",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "assessmentRequirements": "Ordinary interest withholding is an advance credit, not final tax. Account/instrument and assessed-credit facts are required; this final-assessment path is unavailable.",
@@ -1264,8 +1264,8 @@
     "PwC",
     "KPMG"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-12-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -1319,59 +1319,59 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-12-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 7,
+   "primarySources": 8,
    "sources": [
     {
      "label": "Armenian Tax Code article 149(1)(2), investment security disposals",
      "url": "https://www.arlis.am/en/acts/231892",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Armenian Tax Code article 150(7)",
      "url": "https://www.arlis.am/en/acts/231892",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Armenian Law on Universal Health Insurance, articles 11, 13 and 46",
      "url": "https://www.arlis.am/hy/acts/224417",
      "tier": "primary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "Armenian Law HO-500-N, articles 23 and 24, low-wage health contributions",
+     "url": "https://www.arlis.am/hy/acts/235602",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Law HO-175-N of 29 May 2025 amending the Tax Code of the Republic of Armenia (arts. 147(1)(16.1), 150(9.1))",
      "url": "https://www.arlis.am/hy/acts/208560",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Armenian Tax Code article 150(9) and (11), taxable property disposal income",
      "url": "https://www.arlis.am/en/acts/231892",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Armenian Tax Code articles 267 and 269, micro-entrepreneurship",
      "url": "https://www.arlis.am/en/acts/231892",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "HO285N operative turnover Article258 and transition16; read with currentCode",
      "url": "https://www.arlis.am/hy/acts/201067",
      "tier": "primary",
-     "retrieved": "2026-11-14"
-    },
-    {
-     "label": "PwC Worldwide Tax Summaries — Armenia significant developments",
-     "url": "https://taxsummaries.pwc.com/armenia/individual/significant-developments",
-     "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -3372,7 +3372,7 @@
     "exit": "none"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 1,
@@ -3402,7 +3402,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -3412,49 +3412,49 @@
      "label": "Income and Business Tax (Amendment) Act 2024, No 40",
      "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2024/12/Act-No.-40-of-2024-Income-and-Business-Tax-Amendment-Act-2024.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Income and Business Tax Act, Cap. 55, sections 105–106",
      "url": "https://agm.gov.bz/uploads/laws/63976e6032352_Cap_55_Income_and_Business_Tax_Act.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "Income and Business Tax Act, Cap. 55, Ninth Schedule",
+     "label": "Income and Business Tax Act, Cap. 55, Ninth Schedule and section 108(1)(c)",
      "url": "https://agm.gov.bz/uploads/laws/63976e6032352_Cap_55_Income_and_Business_Tax_Act.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Income and Business Tax Act, Cap. 55, section 108(1)(h)",
      "url": "https://agm.gov.bz/uploads/laws/63976e6032352_Cap_55_Income_and_Business_Tax_Act.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Income and Business Tax (Amendment) Act 2024, No. 40",
      "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2024/12/Act-No.-40-of-2024-Income-and-Business-Tax-Amendment-Act-2024.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "SSB FIN15A contribution form, effective4April2022",
      "url": "https://www.socialsecurity.org.bz/wp-content/uploads/2022/04/FIN15A_2022_editable_F.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Belize Social Security Board contributions",
      "url": "https://socialsecurity.org.bz/contributions/",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Qualified Retirement Program",
      "url": "https://www.belizetourismboard.org/programs-events/retirement-program/",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -4198,8 +4198,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
-   "edited": "2026-11-16",
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
@@ -4227,59 +4227,59 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-11-16"
+    "updated": "2026-12-31"
    },
    "primarySources": 8,
    "sources": [
     {
      "label": "Income Tax Act 2026, Schedule 1 resident rates",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, Schedule 1 net aggregate gains",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, Schedule 1 resident withholding",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, section 20 investment income",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, section 112(5)",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, Schedule 1 company rates",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act 2026, section 14",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Act2026, Schedule1 and s112(5)",
-     "url": "https://elaws.gov.bw/principal-legislation/income-tax/",
+     "url": "https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=954:income-tax-act-amendment-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -6080,14 +6080,14 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-12-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
     "Chile Servicio de Impuestos Internos",
-    "Government Chile Superintendencia de Pensiones",
     "Government Chile Servicio de Impuestos Internos",
+    "Government Chile Superintendencia de Pensiones",
     "Chile Superintendencia de Pensiones"
    ],
    "schedule": {
@@ -6116,17 +6116,23 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-12-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 17,
+   "primarySources": 18,
    "sources": [
     {
      "label": "IGC assessment2026 on calendar2025 income",
      "url": "https://www.sii.cl/valores_y_fechas/renta/2026/personas_naturales.html",
      "tier": "primary",
      "retrieved": "2026-12-15"
+    },
+    {
+     "label": "SII 2026 filing guide — ordinary rent enters Global Complementary Tax",
+     "url": "https://www.sii.cl/servicios_online/renta/guia_practica_renta_2026.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Worker mandatory AFP pension contribution",
@@ -6161,12 +6167,6 @@
     {
      "label": "AFP Uno 2025 commission for new affiliates",
      "url": "https://www.spensiones.cl/portal/institucional/594/w3-article-16714.html",
-     "tier": "primary",
-     "retrieved": "2026-12-15"
-    },
-    {
-     "label": "Definitive February 2025 unemployment ceiling",
-     "url": "https://www.spensiones.cl/portal/institucional/594/articles-16264_recurso_1.pdf",
      "tier": "primary",
      "retrieved": "2026-12-15"
     }
@@ -6958,15 +6958,14 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-11-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-02",
    "tier": 2,
    "sourcePublishers": [
-    "Republic of Croatia, Narodne novine",
     "Government (Narodne novine)",
     "Government (Porezna uprava)",
-    "Government (Ministry of the Interior)"
+    "PwC"
    ],
    "schedule": {
     "rate": 0.3,
@@ -7114,64 +7113,68 @@
     {
      "name": "Digital Nomad Visa - Foreign-Income Tax Exemption",
      "years": 1.5
+    },
+    {
+     "name": "Exempt bond interest",
+     "years": null
     }
    ],
    "precision": "high",
    "lastVerified": "2026-05-02",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 10,
+   "primarySources": 11,
    "sources": [
     {
      "label": "Income Tax Act amendments NN152/2024",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2024_12_152_2505.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Contribution bases for2026 NN150/2025",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_12_150_2237.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Income Tax Act Articles 67 and 70, financial capital gains",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_115_2525.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Income Tax Act Articles 58 and 62, real-estate gains",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_115_2525.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Croatian Tax Administration opinion 410-01/17-08/29, reproduced by RRiF",
      "url": "https://www.rrif.hr/porezni_tretman_kapitalnih_dobitaka_po_osnovi_trgo-3543-misljenje/",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "NN 150/2025 Article 14: seven lump-sum deemed-income bands for 2026",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_12_150_2237.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Lump-sum self-employment tax at 12% of deemed income",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2020_01_1_1.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Income Tax Act amendment NN 138/2020, Article 2",
      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2020_12_138_2625.html",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -7293,7 +7296,7 @@
    "secondaryPublishers": [
     "EY"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 2,
@@ -7333,7 +7336,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -7504,7 +7507,7 @@
     "PwC",
     "KPMG"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-10-22",
    "tier": 2,
@@ -7544,7 +7547,7 @@
    "precision": "high",
    "lastVerified": "2026-10-22",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -7706,10 +7709,9 @@
     "exit": "secondary"
    },
    "secondaryPublishers": [
-    "PwC",
-    "Deloitte"
+    "PwC"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-14",
    "verified": "2026-04-30",
    "tier": 2,
@@ -7744,7 +7746,7 @@
    "precision": "high",
    "lastVerified": "2026-04-30",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": "2026-11-14"
    },
@@ -7754,7 +7756,7 @@
      "label": "Government Czech Social Security Administration",
      "url": "https://www.cssz.gov.cz/web/cz/maximalni-vymerovaci-zaklad",
      "tier": "primary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Government Financial Administration Czech Republic",
@@ -7766,31 +7768,31 @@
      "label": "PwC WWTS Czech Republic: taxes-on-personal-income",
      "url": "https://taxsummaries.pwc.com/czech-republic/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS Czech Republic: other-tax-credits-and-incentives",
      "url": "https://taxsummaries.pwc.com/czech-republic/individual/other-tax-credits-and-incentives",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS Czech Republic: other-taxes",
      "url": "https://taxsummaries.pwc.com/czech-republic/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS Czech Republic: income-determination",
      "url": "https://taxsummaries.pwc.com/czech-republic/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS Czech Republic: income-determination",
      "url": "https://taxsummaries.pwc.com/czech-republic/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Zakon o danich z prijmu (586/1992 Sb.) - sec 4 - Osvobozeni od dane",
@@ -7908,8 +7910,8 @@
    "basis": "worldwide",
    "rates": {
     "wages": 0.335,
-    "gainsLong": null,
-    "dividends": null,
+    "gainsLong": 0.3,
+    "dividends": 0.3,
     "interest": null,
     "rent": null,
     "crypto": null
@@ -7928,8 +7930,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-12-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
@@ -7953,53 +7955,59 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-12-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 6,
+   "primarySources": 7,
    "sources": [
     {
      "label": "DGI IRPP official presentation",
      "url": "https://dgi.gouv.cd/impot-sur-le-revenu-des-personnes-physiques-irpp/",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "DGI IRPP income categories and resident scope",
-     "url": "https://dgi.gouv.cd/impot-sur-le-revenu-des-personnes-physiques-irpp/",
+     "label": "Law 23/053 articles 82–84: private gains and base",
+     "url": "https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-irpp.pdf#page=45",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "Law 23/053 articles 80–81: capital income",
+     "url": "https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-irpp.pdf#page=44",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Law 23/053 gazette: provincial rental-income jurisdiction",
      "url": "https://dbz-avocats.com/uploads/214d78f393427abaf226a1e95a7c97b8/loi-Impot-sur-les-soci%C3%A9t%C3%A9s.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "CNSS contribution rates",
      "url": "https://cnss.cd/?page_id=1388",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "CNSS worker coverage",
      "url": "https://cnss.cd/?page_id=1735",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Law 23/053 articles 70–71: salary pension deduction",
      "url": "https://dbz-avocats.com/uploads/214d78f393427abaf226a1e95a7c97b8/loi-Impot-sur-les-soci%C3%A9t%C3%A9s.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC DR Congo overview: net wealth tax",
      "url": "https://taxsummaries.pwc.com/democratic-republic-of-the-congo",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -8033,9 +8041,15 @@
      "tax": 90000,
      "rate": 0.3
     },
-    "owner300k": null,
+    "owner300k": {
+     "tax": 90000,
+     "rate": 0.3
+    },
     "landlord": null,
-    "ownerDividends": null,
+    "ownerDividends": {
+     "tax": 150000,
+     "rate": 0.3
+    },
     "salary1m": {
      "tax": 335000,
      "rate": 0.335
@@ -8043,20 +8057,20 @@
     "portfolio1m": null,
     "crypto1m": null,
     "portfolio5m": null,
-    "companySale": null,
+    "companySale": {
+     "tax": 3000000,
+     "rate": 0.3
+    },
     "portfolio25m": null
    },
    "scenarioNotes": [
-    "Small investor, $100k portfolio: not computed — CD: interest_income cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
+    "Small investor, $100k portfolio: not computed — CD: interest_income cannot be calculated: Law 23/053 art. 80 exempts savings-account interest and specified public debt, while art. 81 taxes other interest on its gross amount. The generic interest input cannot apply the exempt instrument rule; a confirmed taxable net category can be assessed before withholding credits.",
     "Crypto, $50k gains on coins held 2 years: not computed — CD: crypto_gains cannot be calculated: Business/turnover method or crypto asset/activity classification must be established separately; the net global IRPP tariff cannot establish these categories from generic gross inputs.",
-    "Small company owner, $300k a year as dividends, no other assets: not computed — CD: dividends cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
     "Landlord, $200k net rent, local property worth $4M: not computed — CD: rental_income cannot be calculated: Ordinary rental receipts are outside national IRPP under Law 23/053; the applicable provincial rental-income tax and property location must be established.",
-    "Business owner, $500k dividends from own company: not computed — CD: dividends cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
-    "Investor, $1M portfolio: not computed — CD: interest_income cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
+    "Investor, $1M portfolio: not computed — CD: interest_income cannot be calculated: Law 23/053 art. 80 exempts savings-account interest and specified public debt, while art. 81 taxes other interest on its gross amount. The generic interest input cannot apply the exempt instrument rule; a confirmed taxable net category can be assessed before withholding credits.",
     "Crypto, $1M gains on coins held 2 years: not computed — CD: crypto_gains cannot be calculated: Business/turnover method or crypto asset/activity classification must be established separately; the net global IRPP tariff cannot establish these categories from generic gross inputs.",
-    "Investor, $5M portfolio: not computed — CD: interest_income cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
-    "Business owner, sells own company for a $10M long-term gain: not computed — CD: capital_gains_long cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable.",
-    "Investor, $25M portfolio: not computed — CD: interest_income cannot be calculated: Confirm chargeable_income_confirmed=true only for precomputed qualifying net IRPP categories after source/category exemptions and deductions. Output is income-tax liability before withholding credits, not gross-payroll take-home or balance payable."
+    "Investor, $5M portfolio: not computed — CD: interest_income cannot be calculated: Law 23/053 art. 80 exempts savings-account interest and specified public debt, while art. 81 taxes other interest on its gross amount. The generic interest input cannot apply the exempt instrument rule; a confirmed taxable net category can be assessed before withholding credits.",
+    "Investor, $25M portfolio: not computed — CD: interest_income cannot be calculated: Law 23/053 art. 80 exempts savings-account interest and specified public debt, while art. 81 taxes other interest on its gross amount. The generic interest input cannot apply the exempt instrument rule; a confirmed taxable net category can be assessed before withholding credits."
    ],
    "scenarioNotesAsWritten": []
   },
@@ -8089,8 +8103,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-10-22",
    "tier": 1,
    "sourcePublishers": [
@@ -8119,9 +8133,9 @@
    "precision": "high",
    "lastVerified": "2026-10-22",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
    "primarySources": 15,
    "sources": [
@@ -8184,8 +8198,8 @@
      "rate": 0.366374
     },
     "salary100k": {
-     "tax": 36637,
-     "rate": 0.366374
+     "tax": 36749,
+     "rate": 0.367486
     },
     "portfolio100k": null,
     "crypto50k": {
@@ -8197,8 +8211,8 @@
      "rate": 0.417007
     },
     "salary250k": {
-     "tax": 118445,
-     "rate": 0.473781
+     "tax": 118530,
+     "rate": 0.47412
     },
     "nomad300kForeign": {
      "tax": 146392,
@@ -8223,8 +8237,8 @@
      "rate": 0.410491
     },
     "salary1m": {
-     "tax": 564367,
-     "rate": 0.564367
+     "tax": 564443,
+     "rate": 0.564443
     },
     "portfolio1m": null,
     "crypto1m": {
@@ -8265,18 +8279,18 @@
     "wages": "primary",
     "gainsLong": "secondary",
     "gainsShort": "secondary",
-    "dividends": "primary",
+    "dividends": "secondary",
     "interest": "primary",
     "rent": "primary",
-    "crypto": "none",
+    "crypto": "primary",
     "wealth": "secondary",
     "exit": "none"
    },
    "secondaryPublishers": [
     "Deloitte"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-12-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -8290,7 +8304,7 @@
     "from": 50000
    },
    "holdingMonths": 0,
-   "crypto": "exempt",
+   "crypto": "requires_context",
    "regions": [],
    "regionsAdd": false,
    "imputation": false,
@@ -8311,53 +8325,59 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-12-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 6,
+   "primarySources": 7,
    "sources": [
     {
      "label": "Inland Revenue individual income tax return",
      "url": "https://ird.gov.dm/phocadownload/returns/Revised%20PIT%20Return%20IT4B2022.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Dominica Social Security employee contributions and ceiling",
      "url": "https://dss.dm/contributors/definition-ee/pmt-contrib-ee/",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Dominica Social Security FAQ monthly earnings ceiling",
      "url": "https://dss.dm/faq/",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Income Tax Amendment Act 13 of 2021 section 27A",
      "url": "https://dominica.gov.dm/laws/2021/Income%20Tax%20%28Amendment%29%20Bill%2C%202021%20%28Act%20No.%2013%20of%202021%29.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Inland Revenue taxable income classes",
      "url": "https://www.ird.gov.dm/images/documents/starting_a_business_2018.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "Inland Revenue Division — current bank interest exemption",
+     "url": "https://www.ird.gov.dm/customer-service/starting-a-business",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Citizenship by Investment Regulations SRO 8 of 2024",
      "url": "https://dominica.gov.dm/laws/2024/commonwealth_of_dominica_citizenship_by_investment_regulations_sro_8_of_2024.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Deloitte Dominica Highlights 2026 — individual taxation",
      "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-dominicahighlights-2026.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -8416,15 +8436,15 @@
    "scenarioNotes": [
     "DM 2026 salary examples use the DSS 6.75% employee rate on up to XCD 7,000 per month across twelve equal payments; irregular payroll needs its actual monthly insurable base.",
     "DSS self-employment unassessed: dm_se_insurable_base after annual minima/maximum and coverage reconciliation required; net profit is not presumed insured earnings.",
-    "Small investor, $100k portfolio: not computed — the profile publishes no rate for part of this income.",
-    "Crypto, $50k gains on coins held 2 years: not computed — the profile publishes no rate for part of this income.",
-    "Small company owner, $300k a year as dividends, no other assets: not computed — the profile publishes no rate for part of this income.",
-    "Landlord, $200k net rent, local property worth $4M: not computed — the profile publishes no rate for part of this income.",
-    "Business owner, $500k dividends from own company: not computed — the profile publishes no rate for part of this income.",
-    "Investor, $1M portfolio: not computed — the profile publishes no rate for part of this income.",
-    "Crypto, $1M gains on coins held 2 years: not computed — the profile publishes no rate for part of this income.",
-    "Investor, $5M portfolio: not computed — the profile publishes no rate for part of this income.",
-    "Investor, $25M portfolio: not computed — the profile publishes no rate for part of this income."
+    "Small investor, $100k portfolio: not computed — the bank deposit exemption needs an explicit interest class, and the foreign dividend assessment still needs payer and credit facts.",
+    "Crypto, $50k gains on coins held 2 years: not computed — the source does not classify the private token disposal as a capital gain rather than business income or compensation.",
+    "Small company owner, $300k a year as dividends, no other assets: not computed — resident-company dividend credit eligibility and ordering need the payer’s tax facts.",
+    "Landlord, $200k net rent, local property worth $4M: not computed — the residential rent is exempt, but the municipal charge needs the property’s council and its assessed tariff.",
+    "Business owner, $500k dividends from own company: not computed — resident-company dividend credit eligibility and ordering need the payer’s tax facts.",
+    "Investor, $1M portfolio: not computed — the bank deposit exemption needs an explicit interest class, and the foreign dividend assessment still needs payer and credit facts.",
+    "Crypto, $1M gains on coins held 2 years: not computed — the source does not classify the private token disposal as a capital gain rather than business income or compensation.",
+    "Investor, $5M portfolio: not computed — the bank deposit exemption needs an explicit interest class, and the foreign dividend assessment still needs payer and credit facts.",
+    "Investor, $25M portfolio: not computed — the bank deposit exemption needs an explicit interest class, and the foreign dividend assessment still needs payer and credit facts."
    ],
    "scenarioNotesAsWritten": [
     "DM 2026 salary examples use the DSS 6.75% employee rate on up to XCD 7,000 per month across twelve equal payments; irregular payroll needs its actual monthly insurable base."
@@ -8469,7 +8489,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 2,
@@ -8494,7 +8514,7 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -9464,13 +9484,14 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Government Federal Negarit Gazette",
     "PwC",
+    "Government Ethiopia — Federal Negarit Gazette",
     "National Bank of Ethiopia"
    ],
    "schedule": {
@@ -9488,11 +9509,11 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
-   "primarySources": 2,
+   "primarySources": 3,
    "sources": [
     {
      "label": "Income Tax (Amendment) Proclamation No.1395/2025",
@@ -9504,7 +9525,13 @@
      "label": "PwC Ethiopia individual personal income tax",
      "url": "https://taxsummaries.pwc.com/ethiopia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "Federal Income Tax Proclamation No. 979/2016, former article 19(2) business schedule",
+     "url": "https://a-tla.org/ethiopia/income-tax-act/federal-income-tax-proclamation-no-979-2016",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Notice on illegal Birr-paired P2P transactions",
@@ -9532,12 +9559,6 @@
     },
     {
      "label": "PwC Ethiopia individual other taxes",
-     "url": "https://taxsummaries.pwc.com/ethiopia/individual/other-taxes",
-     "tier": "secondary",
-     "retrieved": "2026-11-15"
-    },
-    {
-     "label": "PwC Ethiopia individual other taxes (wealth)",
      "url": "https://taxsummaries.pwc.com/ethiopia/individual/other-taxes",
      "tier": "secondary",
      "retrieved": "2026-11-15"
@@ -9651,7 +9672,7 @@
    "secondaryPublishers": [
     "EY"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 1,
@@ -9675,7 +9696,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -9827,13 +9848,14 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-12-16",
    "verified": "2026-04-30",
    "tier": 1,
    "sourcePublishers": [
     "Government (Finlex)",
     "Government (Verohallinto)",
+    "Finlex (Ministry of Justice)",
     "PwC"
    ],
    "schedule": {
@@ -9930,11 +9952,11 @@
    "precision": "high",
    "lastVerified": "2026-04-30",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-12-16"
    },
-   "primarySources": 10,
+   "primarySources": 11,
    "sources": [
     {
      "label": "Finlex - Act 1140/2025, national earned-income scale 2026",
@@ -9953,6 +9975,12 @@
      "url": "https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/tulot/paaomatulot/",
      "tier": "primary",
      "retrieved": "2026-04-30"
+    },
+    {
+     "label": "Tuloverolaki 1535/1992, 32 §, 33 §, 33 a §, 124 § 2 mom, 139 § (Finlex, ajantasaistettu)",
+     "url": "https://www.finlex.fi/fi/lainsaadanto/1992/1535",
+     "tier": "primary",
+     "retrieved": "2026-10-02"
     },
     {
      "label": "Tuloverolaki 1535/1992 46 § - Hankintameno-olettama (Deemed cost basis)",
@@ -9975,12 +10003,6 @@
     {
      "label": "Verohallinto - Kiinteistovero 2025 (Real Estate Tax)",
      "url": "https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/varallisuus/kiinteisto/",
-     "tier": "primary",
-     "retrieved": "2026-04-30"
-    },
-    {
-     "label": "Verohallinto - Virtuaalivaluuttojen verotus (Crypto guidance)",
-     "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48411/virtuaalivaluuttojen-verotus/",
      "tier": "primary",
      "retrieved": "2026-04-30"
     }
@@ -10099,7 +10121,7 @@
     "exit": "primary"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-03",
    "verified": "2026-04-29",
    "tier": 1,
@@ -10129,7 +10151,7 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": null
    },
@@ -10522,15 +10544,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-22",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
     "Bundesgesetzblatt (Bundesministerium der Justiz)",
     "Bundesministerium der Justiz",
     "Government (BMF)",
-    "Bundesregierung / Bundesamt für Justiz"
+    "Bundesministerium für Gesundheit"
    ],
    "schedule": {
     "rate": 0.45,
@@ -10547,11 +10569,11 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-22"
+    "updated": "2026-12-30"
    },
-   "primarySources": 21,
+   "primarySources": 26,
    "sources": [
     {
      "label": "Steuerfortentwicklungsgesetz (BGBl. 2024 I Nr. 449) Art. 1 Nr. 2 - § 32a Abs. 1 EStG ab Veranlagungszeitraum 2025",
@@ -10572,6 +10594,12 @@
      "retrieved": "2026-04-29"
     },
     {
+     "label": "BMG: employee shares and contribution ceilings",
+     "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
+    {
      "label": "SVBezGrV 2026 § 4: pension ceiling",
      "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/__4.html",
      "tier": "primary",
@@ -10581,25 +10609,19 @@
      "label": "BMG: health ceiling and average supplementary rate",
      "url": "https://www.bundesgesundheitsministerium.de/beitraege/seite",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "BMG: 2025 announced average supplementary contribution",
-     "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/vorlaeufige-finanzergebnisse-der-gkv-fuer-das-jahr-2024-pm-07-03-2025",
+     "label": "PBAV 2025 § 1(1): care contribution base rate",
+     "url": "https://www.gesetze-im-internet.de/pbav_2025/__1.html",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "BMG: employee shares and contribution ceilings",
-     "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung",
+     "label": "SGB XI § 55(3): childless care surcharge",
+     "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
      "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "Einkommensteuergesetz § 10 Abs. 1 Nr. 2 Buchst. a und Satz 6, Abs. 3 - Beiträge zur gesetzlichen Rentenversicherung",
-     "url": "https://www.gesetze-im-internet.de/estg/__10.html",
-     "tier": "primary",
-     "retrieved": "2026-11-22"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -10612,8 +10634,8 @@
      "rate": 0.304586
     },
     "salary100k": {
-     "tax": 40584,
-     "rate": 0.405841
+     "tax": 40854,
+     "rate": 0.408536
     },
     "portfolio100k": {
      "tax": 0,
@@ -10630,8 +10652,8 @@
      "rate": 0.356057
     },
     "salary250k": {
-     "tax": 109071,
-     "rate": 0.436282
+     "tax": 109329,
+     "rate": 0.437317
     },
     "nomad300kForeign": {
      "tax": 119874,
@@ -10656,8 +10678,8 @@
      "rate": 0.263164
     },
     "salary1m": {
-     "tax": 462647,
-     "rate": 0.462647
+     "tax": 462892,
+     "rate": 0.462892
     },
     "portfolio1m": {
      "tax": 12906,
@@ -10722,7 +10744,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-14",
    "verified": "2026-05-27",
    "tier": 2,
@@ -10747,7 +10769,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": "2026-11-14"
    },
@@ -10757,49 +10779,49 @@
      "label": "GRA PAYE 2026",
      "url": "https://gra.gov.gh/domestic-tax/tax-types/paye/",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "GRA Rent Income Tax",
      "url": "https://gra.gov.gh/domestic-tax/tax-types/rent-income-tax/",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "SSNIT 2026 maximum earnings notice",
      "url": "https://www.ssnit.org.gh/wp-content/uploads/2026/01/Public-Notice-Min-Max-Insurable.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Official announcement of virtual asset sandbox participants",
      "url": "https://sec.gov.gh/press-release-official-announcement-of-virtual-asset-sandbox-participants/",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Income Tax Act 2015 section 102(4)-(6)",
      "url": "https://www.brr.gov.gh/acc/registry/docs/TAX%20896-INCOME%20TAX%20ACT,%202015%20(ACT%20896)%20AS%20AMENDED%20BY%20ACTS%20902,%20907,%20915,%20924,%20941,%20956,%20967%20AND%20973.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Ghana individual other taxes",
      "url": "https://taxsummaries.pwc.com/ghana/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Ghana income determination",
      "url": "https://taxsummaries.pwc.com/ghana/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Ghana other taxes: pensions",
      "url": "https://taxsummaries.pwc.com/ghana/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "assessmentRequirements": "Covered employee calculations require statutory basic salary and twelve uniform months. The 2026 GHS 69,000 monthly cap applies; minimum-base and mixed-business cases need separate assessment.",
@@ -10923,7 +10945,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-12-15",
    "verified": "2026-04-30",
    "tier": 2,
@@ -10956,7 +10978,7 @@
    "precision": "high",
    "lastVerified": "2026-04-30",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-12-15"
    },
@@ -10966,43 +10988,43 @@
      "label": "Government of Gibraltar - Income Tax Office",
      "url": "https://www.gibraltar.gov.gi/income-tax-office",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Rates of Tax Rules 1989, rule 3A",
      "url": "https://www.gibraltarlaws.gov.gi/legislations/rates-of-tax-rules-1989-395/download",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Social Insurance Contribution Class WEF 01/07/2026",
      "url": "https://www.gibraltar.gov.gi/uploads/Income%20Tax%20Office/Self-Employed/Social%20Insurance%20Contributions%20Class%202026-2027x.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Government of Gibraltar - Qualifying Individuals",
      "url": "https://www.gibraltar.gov.gi/income-tax-office/individuals-and-employees/qualifying-individuals",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "EY - Gibraltar issues Budget 2026",
      "url": "https://www.ey.com/en_gl/technical/tax-alerts/gibraltar-issues-budget-2026",
      "tier": "secondary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Gibraltar (Individual - Other taxes)",
      "url": "https://taxsummaries.pwc.com/gibraltar/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Gibraltar (Individual - Income determination)",
      "url": "https://taxsummaries.pwc.com/gibraltar/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -11546,15 +11568,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
-    "Congreso de la República; official mirror Tribunal Supremo Electoral",
-    "Congreso de la República / Diario de Centro América",
-    "IGSS",
-    "PwC"
+    "Government Guatemala — Congreso de la República / Tribunal Supremo Electoral",
+    "Government Guatemala — Congreso de la República / Diario de Centro América",
+    "PwC",
+    "KPMG"
    ],
    "schedule": {
     "rate": 0.07,
@@ -11577,59 +11599,59 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
-   "primarySources": 3,
+   "primarySources": 2,
    "sources": [
     {
      "label": "Decreto 10-2012, consolidation labelled 2017",
      "url": "https://www.tse.org.gt/images/UECFFPP/leyes/decreto_10-2012_Ley_actualizacion_tributaria.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Decreto 13-2026",
      "url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/3bcf4-13-2026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-15"
-    },
-    {
-     "label": "IGSS contribution explanation",
-     "url": "https://www.igssgt.org/noticias/2023/01/06/propositos-2023-estar-afiliado-al-igss-es-beneficioso-para-el-asegurado-y-sus-seres-queridos/",
-     "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Guatemala individual income tax rates",
      "url": "https://taxsummaries.pwc.com/guatemala/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Guatemala individual income determination",
      "url": "https://taxsummaries.pwc.com/guatemala/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "KPMG Guatemala 2026 investment guide, tax system",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/pa/pdf/Guatemala-EN-Investment-2026.pdf",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Guatemala individual other taxes",
      "url": "https://taxsummaries.pwc.com/guatemala/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Guatemala individual deductions",
      "url": "https://taxsummaries.pwc.com/guatemala/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Guatemala business income systems",
      "url": "https://taxsummaries.pwc.com/guatemala/corporate/taxes-on-corporate-income",
      "tier": "secondary",
-     "retrieved": "2026-11-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "assessmentRequirements": "Ordinary earnings-system local business tax is 25% of stated taxable net profit. Foreign-client receipts require the place of service to establish source; services performed or exported from Guatemala are Guatemala-source. The optional simplified system needs monthly gross receipts and an election. Inter-vivos gifts need separate assessment.",
@@ -12332,27 +12354,25 @@
     "crypto": null
    },
    "rateGrades": {
-    "wages": "secondary",
-    "gainsLong": "secondary",
-    "gainsShort": "secondary",
-    "dividends": "secondary",
-    "interest": "secondary",
-    "rent": "secondary",
+    "wages": "primary",
+    "gainsLong": "primary",
+    "gainsShort": "primary",
+    "dividends": "primary",
+    "interest": "primary",
+    "rent": "primary",
     "crypto": "none",
     "wealth": "none",
     "exit": "none"
    },
-   "secondaryPublishers": [
-    "PwC"
-   ],
-   "checked": "2026-12-15",
+   "secondaryPublishers": [],
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
-   "tier": 2,
+   "tier": 1,
    "sourcePublishers": [
+    "Government of Honduras — Servicio de Administración de Rentas",
     "Government of Honduras — La Gaceta",
     "Government of Honduras — Tribunal Superior de Cuentas",
-    "PwC",
     "KPMG"
    ],
    "schedule": {
@@ -12370,12 +12390,36 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
-   "primarySources": 3,
+   "primarySources": 7,
    "sources": [
+    {
+     "label": "SAR Agreement 01-2026, 2026 individual PIT table",
+     "url": "https://www.sar.gob.hn/download/acuerdo-numero-sar-01-2026-publicado-en-fecha-23-de-enero-del-2026-en-la-gaceta-no-37051/",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "SAR individual tax FAQs, capital gains and residential rent",
+     "url": "https://www.sar.gob.hn/faqs/",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "SAR 2026 individual income-tax return guidance",
+     "url": "https://www.sar.gob.hn/wp-content/uploads/2026/02/Ayuda-Impuesto-Sobre-la-Renta-Persona-Natural-Codigo-102-1.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "SAR individual return, ordinary rental income and expenses",
+     "url": "https://www.sar.gob.hn/wp-content/uploads/2026/02/Ayuda-Impuesto-Sobre-la-Renta-Persona-Natural-Codigo-102-1.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
     {
      "label": "Decree 48-2024, articles 1, 2 and 4",
      "url": "https://www.tsc.gob.hn/web/leyes/Decreto-48-2024.pdf",
@@ -12395,28 +12439,10 @@
      "retrieved": "2026-11-15"
     },
     {
-     "label": "PwC Honduras individual personal income tax",
-     "url": "https://taxsummaries.pwc.com/honduras/individual/taxes-on-personal-income",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
-    },
-    {
-     "label": "PwC Worldwide Tax Summaries - Honduras individual taxes",
-     "url": "https://taxsummaries.pwc.com/honduras/individual/taxes-on-personal-income",
-     "tier": "secondary",
-     "retrieved": "2026-05-27"
-    },
-    {
      "label": "KPMG TIES 2026 Honduras, social security and deductions",
      "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/01/TIES-Honduras.pdf.coredownload.inline.pdf",
      "tier": "secondary",
      "retrieved": "2026-11-15"
-    },
-    {
-     "label": "PwC Honduras individual income determination",
-     "url": "https://taxsummaries.pwc.com/honduras/individual/income-determination",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
     }
    ],
    "assessmentRequirements": "Municipal personal income tax is included for local wages. A sole trader needs gross turnover to assess the separate municipal business tax. Optional RAP applies only to participating beneficiaries; special IHSS enrollment of self-employed people is outside the ordinary non-enrolled example.",
@@ -12425,68 +12451,57 @@
     "nomad100kLocal": null,
     "salary100k": {
      "tax": 22328,
-     "rate": 0.223283,
-     "secondary": true
+     "rate": 0.223283
     },
     "portfolio100k": {
      "tax": 100,
      "rate": 0.016667,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "crypto50k": null,
     "soleTrader150k": null,
     "salary250k": {
      "tax": 60616,
-     "rate": 0.242463,
-     "secondary": true
+     "rate": 0.242463
     },
     "nomad300kForeign": null,
     "nomad300kLocal": null,
     "owner300k": {
      "tax": 30000,
-     "rate": 0.1,
-     "secondary": true
+     "rate": 0.1
     },
     "landlord": {
      "tax": 46579,
      "rate": 0.232893,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "ownerDividends": {
      "tax": 50000,
-     "rate": 0.1,
-     "secondary": true
+     "rate": 0.1
     },
     "salary1m": {
      "tax": 252053,
-     "rate": 0.252053,
-     "secondary": true
+     "rate": 0.252053
     },
     "portfolio1m": {
      "tax": 1000,
      "rate": 0.016667,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "crypto1m": null,
     "portfolio5m": {
      "tax": 5000,
      "rate": 0.016667,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "companySale": {
      "tax": 1000000,
-     "rate": 0.1,
-     "secondary": true
+     "rate": 0.1
     },
     "portfolio25m": {
      "tax": 25000,
      "rate": 0.016667,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     }
    },
    "scenarioNotes": [
@@ -12531,7 +12546,7 @@
     "PwC",
     "Deloitte"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-12-15",
    "verified": "2026-04-29",
    "tier": 2,
@@ -12572,7 +12587,7 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-12-15"
    },
@@ -12588,7 +12603,7 @@
      "label": "2026–27 Budget – Tax Measures",
      "url": "https://www.ird.gov.hk/eng/faq/budget2026_27.htm",
      "tier": "primary",
-     "retrieved": "2026-11-11"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Mandatory Provident Fund FAQ",
@@ -12729,7 +12744,7 @@
     "gainsLong": null,
     "dividends": 0.15,
     "interest": 0.28,
-    "rent": 0.15,
+    "rent": 0.135,
     "crypto": 0.15
    },
    "rateGrades": {
@@ -12747,8 +12762,8 @@
     "PwC",
     "Deloitte"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-04-30",
    "tier": 2,
    "sourcePublishers": [
@@ -12772,7 +12787,7 @@
       "gainsLong": null,
       "dividends": 0.15,
       "interest": 0.28,
-      "rent": 0.15,
+      "rent": 0.135,
       "crypto": 0.15
      },
      "rateGrades": {
@@ -12822,11 +12837,11 @@
    "precision": "high",
    "lastVerified": "2026-04-30",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 11,
+   "primarySources": 12,
    "sources": [
     {
      "label": "NAV (Nemzeti Ado- es Vamhivatal) - Szemelyi Jovedelemado 2025",
@@ -12856,7 +12871,7 @@
      "label": "NAV: Kedvező változások az átalányadózásban",
      "url": "https://nav.gov.hu/szja/ujdonsagok-tudnivalok/Kedvezo_valtozasok_az_atalanyadozasban",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "1995. evi CXVII. torveny (SZJA tv.) 67/B. § - Tartos Befektetesi Szamla (TBSZ)",
@@ -12905,8 +12920,8 @@
      "secondary": true
     },
     "landlord": {
-     "tax": 30000,
-     "rate": 0.15,
+     "tax": 27000,
+     "rate": 0.135,
      "wealthTax": 0,
      "secondary": true
     },
@@ -13441,7 +13456,7 @@
     "crypto": null
    },
    "rateGrades": {
-    "wages": "primary",
+    "wages": "secondary",
     "gainsLong": "secondary",
     "gainsShort": "secondary",
     "dividends": "secondary",
@@ -13455,14 +13470,14 @@
     "PwC",
     "Deloitte"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-12-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
-    "Government of Indonesia (BPK)",
     "Government BPJS Ketenagakerjaan",
     "Minister of Finance, Indonesia",
+    "Government of Indonesia (BPK)",
     "Indonesian Directorate General of Immigration"
    ],
    "schedule": {
@@ -13496,35 +13511,35 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-12-14"
+    "updated": "2026-12-29"
    },
    "primarySources": 6,
    "sources": [
     {
-     "label": "UU No. 7 Tahun 2021 (HPP Law)",
-     "url": "https://peraturan.bpk.go.id/Details/186023/uu-no-7-tahun-2021",
-     "tier": "primary",
-     "retrieved": "2026-04-29"
-    },
-    {
      "label": "BPJS Ketenagakerjaan FAQ on foreign workers",
-     "url": "https://www.bpjsketenagakerjaan.go.id/search.html",
+     "url": "https://www.bpjsketenagakerjaan.go.id/search.html/",
      "tier": "primary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "BPJS Ketenagakerjaan letter B/1226/022026",
      "url": "https://494075.fs1.hubspotusercontent-na1.net/hubfs/494075/compliance-portal/notification-number-b1226022026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PMK50/2025 articles11-12,17-22,25-28 and annex",
      "url": "https://jdih.kemenkeu.go.id/download/66a7633b-9e1b-4a54-9046-5320aa96c7e1/2025pmkeuangan050.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "UU No. 7 Tahun 2021 (HPP Law)",
+     "url": "https://peraturan.bpk.go.id/Details/186023/uu-no-7-tahun-2021",
+     "tier": "primary",
+     "retrieved": "2026-04-29"
     },
     {
      "label": "Direktorat Jenderal Imigrasi - Second Home Visa (KITAS)",
@@ -13542,13 +13557,13 @@
      "label": "PwC WWTS - Indonesia (Individual)",
      "url": "https://taxsummaries.pwc.com/indonesia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS - Indonesia individual deductions",
      "url": "https://taxsummaries.pwc.com/indonesia/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -13556,14 +13571,16 @@
     "nomad100kLocal": null,
     "salary100k": {
      "tax": 27406,
-     "rate": 0.274059
+     "rate": 0.274059,
+     "secondary": true
     },
     "portfolio100k": null,
     "crypto50k": null,
     "soleTrader150k": null,
     "salary250k": {
      "tax": 74506,
-     "rate": 0.298024
+     "rate": 0.298024,
+     "secondary": true
     },
     "nomad300kForeign": null,
     "nomad300kLocal": null,
@@ -13585,7 +13602,8 @@
     },
     "salary1m": {
      "tax": 345080,
-     "rate": 0.34508
+     "rate": 0.34508,
+     "secondary": true
     },
     "portfolio1m": null,
     "crypto1m": null,
@@ -14045,8 +14063,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-11-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
@@ -14085,9 +14103,9 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-14"
+    "updated": "2026-12-29"
    },
    "primarySources": 21,
    "sources": [
@@ -14618,7 +14636,7 @@
     "gainsShort": "secondary",
     "dividends": "secondary",
     "interest": "secondary",
-    "rent": "secondary",
+    "rent": "primary",
     "crypto": "secondary",
     "wealth": "primary",
     "exit": "primary"
@@ -14628,15 +14646,15 @@
     "Deloitte",
     "EY"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-14",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
     "Government (Agenzia delle Entrate)",
-    "Italian Republic",
-    "Government (Regione Lazio)",
-    "Roma Capitale"
+    "Government Italy — INPS",
+    "Government Italy — Normattiva",
+    "Government Italy — Agenzia delle Entrate"
    ],
    "schedule": {
     "rate": 0.43,
@@ -14662,7 +14680,7 @@
       "gainsShort": "secondary",
       "dividends": "secondary",
       "interest": "secondary",
-      "rent": "secondary",
+      "rent": "primary",
       "crypto": "secondary",
       "wealth": "primary",
       "exit": "primary"
@@ -14691,11 +14709,11 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": "2026-11-14"
    },
-   "primarySources": 11,
+   "primarySources": 12,
    "sources": [
     {
      "label": "Agenzia delle Entrate — IRPEF: rates and calculation",
@@ -14704,28 +14722,34 @@
      "retrieved": "2026-04-29"
     },
     {
+     "label": "INPS circular 100/2023 — general FPLD employee share",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2023/12/Circolare_14362/Allegati/14514_Circolare-numero-100-del-07-12-2023.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "Circular6/2026: annual thresholds and additional1%",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
      "label": "TUIR51(2)(a): mandatory contributions",
      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=51&atto.codiceRedazionale=086U0917&atto.dataPubblicazioneGazzetta=1986-12-31&vigenza=2026-01-01",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "Agenzia delle Entrate — Cedolare secca",
+     "url": "https://agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/affitto/cedolare-secca",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Article19: distinct IVIE/IVAFE/crypto value taxes",
      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=19&atto.articolo.sottoArticolo=1&atto.codiceRedazionale=011G0247&atto.dataPubblicazioneGazzetta=2011-12-06",
      "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "Regione Lazio — Addizionale Regionale IRPEF 2025",
-     "url": "https://www.regione.lazio.it/tributi-regionali/addizionale-regionale-irpef-e-irap",
-     "tier": "primary",
-     "retrieved": "2026-04-29"
-    },
-    {
-     "label": "Roma Capitale — Addizionale comunale IRPEF",
-     "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF41403",
-     "tier": "primary",
-     "retrieved": "2026-04-29"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Agenzia delle Entrate — Special tax regime for new residents (Art. 24-bis TUIR)",
@@ -14736,12 +14760,6 @@
     {
      "label": "Italian Government — Investor Visa for Italy: Special tax regime for new residents",
      "url": "https://investorvisa.mise.gov.it/index.php/en/home-en/special-tax-regime-for-new-residents",
-     "tier": "primary",
-     "retrieved": "2026-04-29"
-    },
-    {
-     "label": "TUIR — Testo Unico delle Imposte sui Redditi (D.P.R. 917/1986), art. 24-bis",
-     "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&id={59A6FA9D-CC5A-4ED4-AB2D-8B5CF3A53C71}&codiceOrdinamento=200002400000200",
      "tier": "primary",
      "retrieved": "2026-04-29"
     }
@@ -14801,8 +14819,7 @@
     "landlord": {
      "tax": 42000,
      "rate": 0.21,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "ownerDividends": {
      "tax": 130000,
@@ -14886,8 +14903,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-12-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -14911,9 +14928,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-12-15"
+    "updated": "2026-12-30"
    },
    "primarySources": 4,
    "sources": [
@@ -14921,49 +14938,49 @@
      "label": "BODGI2025 fiscal annex art37, printed112-113",
      "url": "https://www.dgi.gouv.ci/assets/documents/EBOOK/BODGI_2025/files/basic-html/page126.html",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "DGI — Impôts et taxes en Côte d’Ivoire, property taxes",
      "url": "https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D%27IVOIRE%20.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "DGI — L'impôt sur les bénéfices non commerciaux",
      "url": "https://www.dgi.gouv.ci/assets/documents/depliants/depliant_Impt-BNC-1.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "CNPS — Indépendant, RSTI",
      "url": "https://www.cnps.ci/independant/",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Ivory Coast individual PIT",
      "url": "https://taxsummaries.pwc.com/ivory-coast/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
-    },
-    {
-     "label": "PwC Worldwide Tax Summaries - Ivory Coast individual taxes",
-     "url": "https://taxsummaries.pwc.com/cote-divoire/individual/taxes-on-personal-income",
-     "tier": "secondary",
-     "retrieved": "2026-05-27"
-    },
-    {
-     "label": "PwC Worldwide Tax Summaries — Ivory Coast other taxes",
-     "url": "https://taxsummaries.pwc.com/ivory-coast/individual/other-taxes",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Ivory Coast income determination and other taxes",
      "url": "https://taxsummaries.pwc.com/ivory-coast/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "PwC Worldwide Tax Summaries — Ivory Coast corporate withholding taxes",
+     "url": "https://taxsummaries.pwc.com/ivory-coast/corporate/withholding-taxes",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "PwC Worldwide Tax Summaries — Ivory Coast other taxes",
+     "url": "https://taxsummaries.pwc.com/ivory-coast/individual/other-taxes",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -15053,13 +15070,14 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Tax Administration Jamaica (published by Jamaica Information Service)",
-    "PwC"
+    "PwC",
+    "KPMG"
    ],
    "schedule": {
     "rate": 0.3,
@@ -15076,7 +15094,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -15086,31 +15104,37 @@
      "label": "Increase in Income Tax Threshold Now in Effect,14April2026",
      "url": "https://jis.gov.jm/increase-in-income-tax-threshold-now-in-effect/",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Jamaica individual PIT rates and annual thresholds",
      "url": "https://taxsummaries.pwc.com/jamaica/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "KPMG Jamaica 2026/2027 budget: calendar-year threshold",
+     "url": "https://assets.kpmg.com/content/dam/kpmgsites/jm/pdf/KPMG%27s%20overview%20of%20Jamaica%27s%202026-2027%20budget.pdf.coredownload.inline.pdf",
+     "tier": "secondary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Jamaica individual income determination",
      "url": "https://taxsummaries.pwc.com/jamaica/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Jamaica individual other taxes",
      "url": "https://taxsummaries.pwc.com/jamaica/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Jamaica overview: net wealth tax",
      "url": "https://taxsummaries.pwc.com/jamaica",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -16071,7 +16095,7 @@
    "taxYear": 2025,
    "basis": "worldwide",
    "rates": {
-    "wages": 0.3776,
+    "wages": null,
     "gainsLong": 0.15,
     "dividends": 0.05,
     "interest": 0.15,
@@ -16092,10 +16116,10 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
-   "edited": "2026-12-16",
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-05-27",
-   "tier": 2,
+   "tier": 1,
    "sourcePublishers": [
     "Kenya Revenue Authority",
     "Government Kenya — Kenya Revenue Authority",
@@ -16123,9 +16147,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-12-16"
+    "updated": "2026-12-31"
    },
    "primarySources": 7,
    "sources": [
@@ -17052,17 +17076,15 @@
     "exit": "secondary"
    },
    "secondaryPublishers": [
-    "PwC",
-    "Deloitte"
+    "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-02",
    "tier": 2,
    "sourcePublishers": [
     "Government Latvia — State Revenue Service",
-    "Government (Latvijas Republikas Saeima)",
-    "Government (Valsts ienemumu dienests)",
+    "Government Latvia — official legislation",
     "PwC"
    ],
    "schedule": {
@@ -17075,7 +17097,7 @@
    "regionsAdd": false,
    "imputation": false,
    "wealthTax": false,
-   "exitTax": false,
+   "exitTax": null,
    "regimes": [
     {
      "name": "Investment Account (Ieguldijuma konts, II konts) - deferred-tax wrapper",
@@ -17093,9 +17115,9 @@
    "precision": "high",
    "lastVerified": "2026-05-02",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
    "primarySources": 6,
    "sources": [
@@ -17103,49 +17125,49 @@
      "label": "State Revenue Service personal income tax rates",
      "url": "https://www.vid.gov.lv/en/personal-income-tax-rates",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "State Revenue Service Latvia rental income option",
      "url": "https://www.vid.gov.lv/en/self-employed-persons-individual-entrepreneurs",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "IIN likums Art. 11.10 - Ieguldijuma konts (Investment Account)",
-     "url": "https://likumi.lv/ta/id/56880-par-iedzivotaju-ienakuma-nodokli#p11_10",
+     "label": "Personal Income Tax Act investment account",
+     "url": "https://likumi.lv/ta/en/en/id/56880",
      "tier": "primary",
-     "retrieved": "2026-05-02"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "VID - Kapitala ienakums un kapitala pieaugums (Capital Income guidance)",
-     "url": "https://www.vid.gov.lv/lv/kapitala-ienakums-un-kapitala-pieaugums",
+     "label": "State Revenue Service microenterprise tax 2026",
+     "url": "https://www.vid.gov.lv/en/microenterprise-tax",
      "tier": "primary",
-     "retrieved": "2026-05-02"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "Mikrouznemumu nodokla likums (Micro-enterprise Tax Law)",
-     "url": "https://likumi.lv/ta/id/215302-mikrouznemumu-nodokla-likums",
+     "label": "State Revenue Service VAT registration threshold",
+     "url": "https://www.vid.gov.lv/en/self-employed-persons-individual-entrepreneurs",
      "tier": "primary",
-     "retrieved": "2026-05-02"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "Jaunuznemumu darbibas atbalsta likums (Start-up Support Law)",
-     "url": "https://likumi.lv/ta/id/287272-jaunuznemumu-darbibas-atbalsta-likums",
+     "label": "Start-up Company Aid Act fixed payments and PIT relief",
+     "url": "https://likumi.lv/ta/en/en/id/287272",
      "tier": "primary",
-     "retrieved": "2026-05-02"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Latvia personal income tax 2026",
      "url": "https://taxsummaries.pwc.com/latvia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Latvia national social insurance and solidarity tax 2026",
      "url": "https://taxsummaries.pwc.com/latvia/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -18643,7 +18665,7 @@
    "basis": "territorial",
    "rates": {
     "wages": 0.45,
-    "gainsLong": null,
+    "gainsLong": 0.3,
     "dividends": 0.1,
     "interest": 0.3,
     "rent": null,
@@ -18651,18 +18673,18 @@
    },
    "rateGrades": {
     "wages": "primary",
-    "gainsLong": "none",
-    "gainsShort": "none",
+    "gainsLong": "primary",
+    "gainsShort": "primary",
     "dividends": "primary",
     "interest": "primary",
-    "rent": "none",
+    "rent": "primary",
     "crypto": "none",
     "wealth": "none",
     "exit": "none"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
@@ -18686,58 +18708,63 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 7,
+   "primarySources": 11,
    "sources": [
     {
      "label": "Taxation (Amendment) (No. 2) Act, 2025, Act 36 of 2025",
      "url": "https://www.mra.mw/admin/storage/download_files/1767960355_Taxation%20(Amendment)%20ACT.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Public Notice: New tax measures under amended Taxation and Value Added Tax laws (March 2026)",
      "url": "https://www.mra.mw/admin/storage/download_files/1774423425_NEW%20TAX%20MEASURES%20UNDER%20AMENDED%20TAXATION%20AND%20VALUE%20ADDED%20TAX%20LAWS%20%20March%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Taxation Act, section 70A",
      "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/06b35bf5-faa2-4fa1-81f7-af650cce4dff/content",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Taxation Act, section 71",
      "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/06b35bf5-faa2-4fa1-81f7-af650cce4dff/content",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Taxation Act, section 104A, withholding credit",
      "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/06b35bf5-faa2-4fa1-81f7-af650cce4dff/content",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Pension Act, 2023, sections 10 and 12",
      "url": "https://labour.gov.mw/images/documents/Malawi-Pension-Act_2023.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "Taxation Act, First Schedule, paragraph (ha)",
+     "label": "Taxation (Amendment) Act, 2026, Act 3 of 2026, section 18A",
+     "url": "https://media.malawilii.org/media/legislation/15519/source_file/2e96ab6e73cdf961/mw-act-2026-3-publication-document.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
+    },
+    {
+     "label": "Taxation Act, section 27, capital gain source rule",
      "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/06b35bf5-faa2-4fa1-81f7-af650cce4dff/content",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "assessmentLimits": [
-    "Without explicit qualified country_tax_context: Individual residential gross rent is 15% final from 14 April 2026, with no expense deduction and only withholding credit; residential/commercial class, period and withheld tax are required.",
-    "Local capital-asset basis/CPI, listed-share consideration and statutory exemptions require classification; the inherited zero CGT is not supported."
+    "Without explicit qualified country_tax_context: Individual residential gross rent is 15% final from 14 April 2026, with no expense deduction and only withholding credit; residential/commercial class, period and withheld tax are required."
    ],
    "scenarios": {
     "nomad100kForeign": {
@@ -18798,7 +18825,10 @@
      "rate": 0.048823,
      "wealthTax": 0
     },
-    "companySale": null,
+    "companySale": {
+     "tax": 2999649,
+     "rate": 0.299965
+    },
     "portfolio25m": {
      "tax": 74647,
      "rate": 0.049765,
@@ -18808,8 +18838,7 @@
    "scenarioNotes": [
     "Crypto, $50k gains on coins held 2 years: not computed — the profile publishes no rate for part of this income.",
     "Landlord, $200k net rent, local property worth $4M: not computed — Unsupported assessment (MW): Without explicit qualified country_tax_context: Individual residential gross rent is 15% final from 14 April 2026, with no expense deduction and only withholding credit; residential/commercial class, period and withheld tax are required.",
-    "Crypto, $1M gains on coins held 2 years: not computed — the profile publishes no rate for part of this income.",
-    "Business owner, sells own company for a $10M long-term gain: not computed — Unsupported assessment (MW): Local capital-asset basis/CPI, listed-share consideration and statutory exemptions require classification; the inherited zero CGT is not supported."
+    "Crypto, $1M gains on coins held 2 years: not computed — the profile publishes no rate for part of this income."
    ],
    "scenarioNotesAsWritten": []
   },
@@ -18842,15 +18871,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-12-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Ministry of Finance Malaysia",
+    "Government PERKESO",
     "HASiL / Inland Revenue Board",
-    "HASiL / IRBM",
-    "PwC Malaysia"
+    "HASiL / IRBM"
    ],
    "schedule": {
     "rate": 0.3,
@@ -18891,17 +18920,23 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-12-15"
+    "updated": "2026-12-30"
    },
-   "primarySources": 6,
+   "primarySources": 7,
    "sources": [
     {
      "label": "Ministry of Finance Malaysia - Budget 2027 Tax Measures, Appendix 1 (Review of income tax rates for resident individual) and Appendix 2 (individual relief)",
      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
      "tier": "primary",
      "retrieved": "2026-10-22"
+    },
+    {
+     "label": "PERKESO Social Security Protection for Foreign Workers, 2026 flyer",
+     "url": "https://www.perkeso.gov.my/images/pekerja_asing/flyers/24022026_Flyer_English.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-30"
     },
     {
      "label": "BE2025 explanatory notes B2/B15-B17",
@@ -18913,19 +18948,19 @@
      "label": "FSI Guidelines amended20 June2024",
      "url": "https://www.hasil.gov.my/wp-content/uploads/20240620-guidelines-tax-treatment-in-relation-to-income-received-from-abroad-amendment-june-2024.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-13"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Digital Currency Transactions Guidelines, 2nd edition (5 December 2025), para 3.2.2(i), p. 10",
      "url": "https://www.hasil.gov.my/wp-content/uploads/garis-panduan-layanan-cukai-ke-atas-transaksi-mata-wang-digital.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "RPGT rates",
      "url": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/",
      "tier": "primary",
-     "retrieved": "2026-11-13"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "BE2025 explanatory notes,36pages",
@@ -18934,16 +18969,10 @@
      "retrieved": "2026-11-13"
     },
     {
-     "label": "PwC Malaysia - 2025/2026 Malaysian Tax Booklet",
-     "url": "https://www.pwc.com/my/en/publications/mtbb.html",
+     "label": "PwC Worldwide Tax Summaries - Malaysia individual taxes on personal income",
+     "url": "https://taxsummaries.pwc.com/malaysia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-05-27"
-    },
-    {
-     "label": "PwC Worldwide Tax Summaries - Malaysia individual income determination",
-     "url": "https://taxsummaries.pwc.com/malaysia/individual/income-determination",
-     "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -19267,7 +19296,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-12-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -19307,7 +19336,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-12-16"
    },
@@ -19317,49 +19346,49 @@
      "label": "FinanceAct14/2026 section7 and28:35%band and FSC duration",
      "url": "https://mra.mu/download/FinanceAct2026.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Domestic dividends and qualifying interest exemptions",
      "url": "https://www.mra.mu/individuals/exempt-income?highlight=WyJ0aGUiXQ%3D%3D",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "July2026monthlyNSFceiling and coverage",
      "url": "https://www.mra.mu/index.php/employers/npf-nsf-contributions?highlight=WyJhIiwiaSIsImFyZSIsImEgaSJd",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "MRA obligation to file an individual return",
      "url": "https://www.mra.mu/index.php/individuals/obligation-to-file-a-return",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "PwC Worldwide Tax Summaries - Mauritius individual taxes",
+     "url": "https://taxsummaries.pwc.com/mauritius/individual/taxes-on-personal-income",
+     "tier": "secondary",
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Resident foreign receipts; local-source work distinct",
      "url": "https://taxsummaries.pwc.com/mauritius/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "PwC Mauritius employment and investment income",
+     "url": "https://taxsummaries.pwc.com/mauritius/individual/income-determination",
+     "tier": "secondary",
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Whole monthly basic rate and separate bonus",
      "url": "https://taxsummaries.pwc.com/mauritius/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "PwC Mauritius income determination",
-     "url": "https://taxsummaries.pwc.com/mauritius/individual/income-determination",
-     "tier": "secondary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "PwC Mauritius other taxes",
-     "url": "https://taxsummaries.pwc.com/mauritius/individual/other-taxes",
-     "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -19495,7 +19524,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-12-15",
    "verified": "2026-05-27",
    "tier": 2,
@@ -19520,7 +19549,7 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-12-15"
    },
@@ -19530,49 +19559,49 @@
      "label": "SAT RMF2026 Annex8 C.II",
      "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
-     "label": "IMSS 2024 financial report, table A.3",
-     "url": "https://www.imss.gob.mx/sites/all/statics/pdf/estadisticas/ifa/ifa-2024.pdf",
+     "label": "IMSS 2024–2025 financial report, table A.3",
+     "url": "https://www.imss.gob.mx/sites/all/statics/pdf/informes/20242025/15-anexos.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "INEGI 2025 UMA notice",
      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/uma/uma2025.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "INEGI notice of 2026 UMA effective date",
      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Mexico individual taxes",
      "url": "https://taxsummaries.pwc.com/mexico/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Mexico individual income determination",
      "url": "https://taxsummaries.pwc.com/mexico/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "KPMG Taxation of International Executives: Mexico 2026",
      "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/01/TBB-Mexico.pdf.coredownload.inline.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Mexico individual other taxes",
      "url": "https://taxsummaries.pwc.com/mexico/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -19666,15 +19695,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-10-22",
    "tier": null,
    "sourcePublishers": [
-    "Serviciul Fiscal de Stat",
-    "Serviciul Fiscal de Stat / Parliament",
-    "Government Moldova — Ministry of Finance",
-    "Republic of Moldova legal register / Parliament"
+    "Ministerul Finanțelor al Republicii Moldova",
+    "PwC",
+    "Monitorul Oficial al Republicii Moldova",
+    "Casa Națională de Asigurări Sociale"
    ],
    "schedule": {
     "rate": 0.12,
@@ -19696,59 +19725,59 @@
    "precision": "medium",
    "lastVerified": "2026-10-22",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
-   "primarySources": 12,
+   "primarySources": 6,
    "sources": [
     {
-     "label": "Generalized tax practice question 29.1.1.25",
-     "url": "https://www.sfs.md/ro/intrebare-baza-de-date-generalizare/99",
+     "label": "Ministerul Finanțelor - Circulara privind elaborarea bugetelor locale pe anul 2026 (nr. 06/2-07-30 din 25.08.2025), IVPF table",
+     "url": "https://www.mf.gov.md/ro/buget/circulara-bugetar%C4%83",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-10-22"
     },
     {
-     "label": "Tax Code: property wealth tax",
-     "url": "https://www.sfs.md/uploads/files/codul%20fiscal/PARLAMENTUL%20REPUBLICII%20MOLDOVA.pdf",
-     "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "Ministry of Finance 2026 personal allowance income ceiling",
-     "url": "https://mf.gov.md/ro/content/modific%C4%83rile-efectuate-%C3%AEn-codul-fiscal-pentru-anul-2026-privind-impozitul-pe-venit-tva",
-     "tier": "primary",
-     "retrieved": "2026-11-16"
-    },
-    {
-     "label": "Tax Code article 33(1¹) amendment history",
-     "url": "https://www.legis.md/cautare/downloadpdf/149766",
-     "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "MF Order150/2018 annex2 paras21–26,67; OMF93/2025 consolidation (official indexed text; full PDF access failed)",
-     "url": "https://www.legis.md/cautare/downloadpdf/150568",
-     "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "Law247/2026, Gazette543-544, printed17 and33: enacted 1 January 2027 ordinary exemption only",
-     "url": "https://monitorul.gov.md/flow/services/view.php?doc=pFKBQhenCGpqbSNFAw2g.pdf&format=pdf&subfolder=October2026/&page=13",
-     "tier": "primary",
-     "retrieved": "2026-11-03"
-    },
-    {
-     "label": "PwC Moldova IT park single tax",
-     "url": "https://taxsummaries.pwc.com/moldova/corporate/tax-credits-and-incentives",
+     "label": "PwC Moldova 2026 personal allowance income ceiling",
+     "url": "https://taxsummaries.pwc.com/moldova/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Moldova mandatory health contribution deduction",
      "url": "https://taxsummaries.pwc.com/moldova/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "PwC Worldwide Tax Summaries - Moldova individual taxes",
+     "url": "https://taxsummaries.pwc.com/moldova/individual/taxes-on-personal-income",
+     "tier": "secondary",
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "PwC Moldova personal deductions and 2026 allowances",
+     "url": "https://taxsummaries.pwc.com/moldova/individual/deductions",
+     "tier": "secondary",
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "Legea nr. 178/2018 (Codul fiscal, art. 15 lit. a)), Monitorul Oficial nr. 309-320, 17.08.2018",
+     "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/2061",
+     "tier": "primary",
+     "retrieved": "2026-10-22"
+    },
+    {
+     "label": "CNAS - Particularitățile calculării și virării contribuțiilor de asigurări sociale de stat obligatorii, 2026",
+     "url": "https://cnas.gov.md/sites/default/files/2026-10/Particularitati2026.pdf",
+     "tier": "primary",
+     "retrieved": "2026-10-22"
+    },
+    {
+     "label": "Legea fondurilor asigurării obligatorii de asistență medicală pentru anul 2026 nr. 321/2025, art. 4(1) - Monitorul Oficial nr. 659-661, 31.12.2025",
+     "url": "https://monitorul.gov.md/ro/monitorul/view/pdf/3204/part/1",
+     "tier": "primary",
+     "retrieved": "2026-10-22"
     }
    ],
    "assessmentLimits": [
@@ -19855,8 +19884,8 @@
    "secondaryPublishers": [
     "EY"
    ],
-   "checked": "2026-12-15",
-   "edited": "2026-11-15",
+   "checked": "2026-12-30",
+   "edited": "2026-12-30",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
@@ -19891,9 +19920,9 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
-    "updated": "2026-11-15"
+    "updated": "2026-12-30"
    },
    "primarySources": 5,
    "sources": [
@@ -19901,37 +19930,37 @@
      "label": "Caisses Sociales de Monaco, five-year payroll rates and ceilings",
      "url": "https://www.en.caisses-sociales.mc/media/multimedia/lightbox/rates-and-upper-limits-for-the-last-5-financial-years",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Caisses Sociales de Monaco, CMRC employee contribution share",
      "url": "https://www.en.caisses-sociales.mc/home/employer/employer/professional-employer-organisation/contributions",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Caisses Sociales de Monaco, October 2026 payroll rates and ceilings",
      "url": "https://www.en.caisses-sociales.mc/home/employer/employer/professional-employer-organisation/contributions",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Monaco long-stay supporting-document alternatives",
      "url": "https://www.france-visas.gouv.fr/monaco",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "French Article7 liability and exceptions",
      "url": "https://bofip.impots.gouv.fr/bofip/12995-PGP.html/identifiant=BOI-INT-CVB-MCO-10-20210602",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "EY Worldwide Personal Tax and Immigration Guide 2026, Monaco",
      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-guides/documents/ey-gl-worldwide-personal-immigration-tax-guide-03-2026.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -20290,7 +20319,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -20383,7 +20412,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
@@ -20393,25 +20422,25 @@
      "label": "Zakon o porezu na dohodak fizičkih lica (prečišćen tekst, Sl. list RCG 65/2001 ... Sl. list CG 152/2022), čl. 10, 34-36, 44, 46",
      "url": "https://wapi.gov.me/download/d708eddc-4101-4c20-b77a-90c176ff0a41?version=1.0",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC WWTS Montenegro: personal income tax",
      "url": "https://taxsummaries.pwc.com/montenegro/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC WWTS Montenegro: income determination",
      "url": "https://taxsummaries.pwc.com/montenegro/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
-     "label": "PwC WWTS Montenegro: other taxes",
+     "label": "PwC WWTS Montenegro: other taxes (2025 PIO ceiling)",
      "url": "https://taxsummaries.pwc.com/montenegro/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "assessmentLimits": [
@@ -20523,7 +20552,7 @@
     "exit": "primary"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-14",
    "verified": "2026-05-27",
    "tier": 1,
@@ -20554,7 +20583,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": "2026-11-14"
    },
@@ -20564,49 +20593,49 @@
      "label": "DGI — CGI 2026, article 73-I (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 73-II-C-1 / F-2 / F-5 (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 247-XXXVII-C (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 247-XXXVII-C (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 73-II-G-3 (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 73-II-C-2 (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 64-II (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "DGI — CGI 2026, article 59-II-IV: employee contribution deductions (official CRI copy)",
      "url": "https://casainvest.ma/sites/default/files/2026-02/Code%20impo%CC%82ts%202026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -21112,7 +21141,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -21134,7 +21163,7 @@
    "precision": "low",
    "lastVerified": null,
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
@@ -21144,31 +21173,31 @@
      "label": "PwC Worldwide Tax Summaries — Namibia, Republic of net wealth/worth tax",
      "url": "https://taxsummaries.pwc.com/republic-of-namibia/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Namibia tax reference and rate card, May 2026",
      "url": "https://www.pwc.com/na/en/assets/pdf/namibia-tax-reference-and-rate-card-2026%20-%20May.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Namibia individual income determination",
      "url": "https://taxsummaries.pwc.com/republic-of-namibia/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Namibia individual taxes on personal income",
      "url": "https://taxsummaries.pwc.com/republic-of-namibia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Namibia August 2026 SSC tax alert",
      "url": "https://www.pwc.com/na/en/assets/pdf/tax-alert-august-2026.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "verificationStatus": "partial",
@@ -21498,15 +21527,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
-   "edited": "2026-12-16",
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
-    "Belastingdienst",
     "Government (Belastingdienst)",
     "Overheid.nl (wetten.overheid.nl)",
-    "Government (wetten.overheid.nl)"
+    "Government (wetten.overheid.nl)",
+    "Belastingdienst"
    ],
    "schedule": {
     "rate": 0.495,
@@ -21534,17 +21563,17 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-12-16"
+    "updated": "2026-12-31"
    },
-   "primarySources": 10,
+   "primarySources": 11,
    "sources": [
     {
      "label": "Belastingdienst - Box 1: tarieven 2026 (66 jaar of jonger)",
      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1",
      "tier": "primary",
-     "retrieved": "2026-10-23"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Belastingdienst - Algemene heffingskorting 2026",
@@ -21556,13 +21585,13 @@
      "label": "Belastingdienst - Premie volksverzekeringen 2026",
      "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/premie_volksverzekeringen",
      "tier": "primary",
-     "retrieved": "2026-11-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Belastingdienst - Inkomensafhankelijke bijdrage Zorgverzekeringswet 2026",
      "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/inkomensafhankelijke_bijdrage_zorgverzekeringswet",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Belastingdienst - Hoe betaalt u mee aan de premies werknemersverzekeringen?",
@@ -21586,7 +21615,7 @@
      "label": "Belastingdienst - Berekening box 3-inkomen 2026 (voorlopige percentages)",
      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -21906,7 +21935,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-12-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -21929,7 +21958,7 @@
    "precision": "low",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-12-16"
    },
@@ -21939,49 +21968,49 @@
      "label": "PwC Worldwide Tax Summaries — Nicaragua net wealth/worth tax",
      "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
      "tier": "secondary",
-     "retrieved": "2026-11-10"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Asamblea Nacional; Gazette copy hosted by Instituto Nicaragüense de Energía",
      "url": "https://www.ine.gob.ni/DGE/digesto/leyes/Ley987.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Nicaragua Social Security Law, articles 5 and 8; Regulations, article 16",
      "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/118075/L%201090%20NIC.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Nicaragua Law 987, article 61",
      "url": "https://www.ine.gob.ni/DGE/digesto/leyes/Ley987.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Nicaragua individual taxes",
      "url": "https://taxsummaries.pwc.com/nicaragua/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Nicaragua corporate withholding taxes",
      "url": "https://taxsummaries.pwc.com/nicaragua/corporate/withholding-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Nicaragua individual other taxes",
      "url": "https://taxsummaries.pwc.com/nicaragua/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Nicaragua individual deductions",
      "url": "https://taxsummaries.pwc.com/nicaragua/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -22092,7 +22121,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-11-15",
    "verified": "2026-05-27",
    "tier": 1,
@@ -22116,7 +22145,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-11-15"
    },
@@ -22126,49 +22155,49 @@
      "label": "Nigeria Tax Act 2025, Fourth Schedule",
      "url": "https://irs.tr.gov.ng/wp-content/uploads/2026/09/Gazette-NIGERIA-TAX-ACT-2025_compressed.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Nigeria Tax Act 2025, sections 28 and 34",
      "url": "https://irs.tr.gov.ng/wp-content/uploads/2026/09/Gazette-NIGERIA-TAX-ACT-2025_compressed.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Nigeria Tax Administration Act 2025, section 51",
      "url": "https://nass.gov.ng/documents/download/11250",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "Nigeria Tax Act 2025, section 28",
      "url": "https://irs.tr.gov.ng/wp-content/uploads/2026/09/Gazette-NIGERIA-TAX-ACT-2025_compressed.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Nigeria individual PIT rates",
      "url": "https://taxsummaries.pwc.com/nigeria/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Nigeria overview",
      "url": "https://taxsummaries.pwc.com/nigeria",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Nigeria pension and NHF contributions",
      "url": "https://taxsummaries.pwc.com/nigeria/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     },
     {
      "label": "PwC Nigeria sample personal income tax calculation",
      "url": "https://taxsummaries.pwc.com/nigeria/individual/sample-personal-income-tax-calculation",
      "tier": "secondary",
-     "retrieved": "2026-12-15"
+     "retrieved": "2026-12-30"
     }
    ],
    "scenarios": {
@@ -22493,7 +22522,7 @@
     "exit": "primary"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-04",
    "verified": "2026-10-02",
    "tier": 1,
@@ -22557,7 +22586,7 @@
    "precision": "high",
    "lastVerified": "2026-10-02",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": null
    },
@@ -22723,13 +22752,13 @@
     "rent": "secondary",
     "crypto": "secondary",
     "wealth": "secondary",
-    "exit": "none"
+    "exit": "secondary"
    },
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-12-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -22747,7 +22776,7 @@
    "regionsAdd": false,
    "imputation": false,
    "wealthTax": false,
-   "exitTax": null,
+   "exitTax": false,
    "regimes": [
     {
      "name": "Golden Visa — 5-Year (Investor)",
@@ -22778,9 +22807,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-12-14"
+    "updated": "2026-12-29"
    },
    "primarySources": 2,
    "sources": [
@@ -22788,31 +22817,31 @@
      "label": "Current ten-year programme minimumOMR200000",
      "url": "https://tejarah.gov.om/en/media/news/m4peoqcsjjn94obkfvjym0mg",
      "tier": "primary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "RD38/2025 article27 and grandfathering",
      "url": "https://opaz.gov.om/upload/files/decisions/Royal_Decree38_2025_Issuing_the_law_of_Special_Economic_Zones_and_Free_Zones_English.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Oman personal income tax",
      "url": "https://taxsummaries.pwc.com/oman/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Oman individual other taxes",
      "url": "https://taxsummaries.pwc.com/oman/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Oman overview tax rates",
      "url": "https://taxsummaries.pwc.com/oman",
      "tier": "secondary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -22946,19 +22975,19 @@
     "interest": "primary",
     "rent": "secondary",
     "crypto": "primary",
-    "wealth": "none",
+    "wealth": "secondary",
     "exit": "none"
    },
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-12-16",
    "verified": "2026-05-27",
    "tier": null,
    "sourcePublishers": [
-    "Federal Board of Revenue",
     "PwC",
+    "Federal Board of Revenue",
     "KPMG"
    ],
    "schedule": {
@@ -22976,35 +23005,47 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-12-16"
    },
-   "primarySources": 2,
+   "primarySources": 3,
    "sources": [
+    {
+     "label": "PwC net wealth/worth tax rates, Pakistan",
+     "url": "https://taxsummaries.pwc.com/quick-charts/net-wealth-worth-tax-rates",
+     "tier": "secondary",
+     "retrieved": "2026-12-31"
+    },
     {
      "label": "Income Tax Ordinance, 2001 - amended upto 30.06.2026, ss. 4AB, 7B, 37, 37A; First Schedule Part I Divisions I, III, IIIA, VII",
      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
      "tier": "primary",
-     "retrieved": "2026-10-02"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Income Tax Ordinance 2001 (24 July 2026), section 74",
      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "Income Tax Ordinance 2001, section 15A(1)(a)",
+     "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Pakistan individual personal income tax",
      "url": "https://taxsummaries.pwc.com/pakistan/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Pakistan individual income determination",
      "url": "https://taxsummaries.pwc.com/pakistan/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Pakistan individual taxes",
@@ -23016,7 +23057,7 @@
      "label": "KPMG Pakistan, A Brief of Finance Act 2026, super tax table",
      "url": "https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -23035,7 +23076,8 @@
     "portfolio100k": {
      "tax": 950,
      "rate": 0.158333,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     },
     "crypto50k": {
      "tax": 21135,
@@ -23078,7 +23120,8 @@
     "portfolio1m": {
      "tax": 9500,
      "rate": 0.158333,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     },
     "crypto1m": {
      "tax": 491385,
@@ -23087,7 +23130,8 @@
     "portfolio5m": {
      "tax": 58635,
      "rate": 0.195451,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     },
     "companySale": {
      "tax": 2300000,
@@ -23096,7 +23140,8 @@
     "portfolio25m": {
      "tax": 307635,
      "rate": 0.20509,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     }
    },
    "scenarioNotes": [],
@@ -23130,15 +23175,17 @@
    },
    "secondaryPublishers": [
     "PwC",
-    "Deloitte"
+    "Deloitte",
+    "EY"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "edited": "2026-11-11",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "PwC",
-    "Deloitte"
+    "Deloitte",
+    "EY"
    ],
    "schedule": {
     "rate": 0.15,
@@ -23155,7 +23202,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
     "updated": "2026-11-11"
    },
@@ -23165,31 +23212,37 @@
      "label": "PwC Worldwide Tax Summaries — Palestinian territories, taxes on personal income",
      "url": "https://taxsummaries.pwc.com/palestinian-territories/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Deloitte — Palestinian Territories Highlights 2026",
      "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-palestinianterritorieshighlights-2026.pdf",
      "tier": "secondary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Palestinian territories, income determination",
      "url": "https://taxsummaries.pwc.com/palestinian-territories/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "EY Worldwide Personal Tax and Immigration Guide 2025 — Palestinian Authority",
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-guides/documents/en-gl-wptig-25-april-2025.pdf#page=1214",
+     "tier": "secondary",
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Palestinian territories, other taxes",
      "url": "https://taxsummaries.pwc.com/palestinian-territories/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Palestinian territories, deductions",
      "url": "https://taxsummaries.pwc.com/palestinian-territories/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-11-29"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -23520,7 +23573,7 @@
     "PwC",
     "Deloitte"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -23544,7 +23597,7 @@
    "precision": "low",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
@@ -23554,31 +23607,31 @@
      "label": "PwC Worldwide Tax Summaries — Papua New Guinea net wealth/worth tax",
      "url": "https://taxsummaries.pwc.com/papua-new-guinea/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PNG National Parliament — Income Tax Act 2025, Schedule 2 Part IV",
      "url": "https://static.irc.gov.pg/2025/October/0uvVvY-media-certifiedincometaxact2025.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Papua New Guinea individual taxes",
      "url": "https://taxsummaries.pwc.com/papua-new-guinea/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC Worldwide Tax Summaries — PNG income determination",
      "url": "https://taxsummaries.pwc.com/papua-new-guinea/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Deloitte PNG — Taxation of Individuals, Income Tax Act Rewrite Series",
      "url": "https://www.deloitte.com/content/dam/assets-zone1/au/en/docs/services/tax/2025/income-tax-act-rewrites-series-topic-6-taxation-individuals.pdf?icid=learn_more_content_click",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -23706,7 +23759,7 @@
     "PwC",
     "KPMG"
    ],
-   "checked": "2026-12-13",
+   "checked": "2026-12-28",
    "edited": "2026-11-13",
    "verified": "2026-04-29",
    "tier": 2,
@@ -23742,7 +23795,7 @@
    "precision": "medium",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
     "updated": "2026-11-13"
    },
@@ -24531,7 +24584,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-12-15",
    "verified": "2026-10-23",
    "tier": 2,
@@ -24622,7 +24675,7 @@
    "precision": "high",
    "lastVerified": "2026-10-23",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-12-15"
    },
@@ -24923,7 +24976,7 @@
    "slug": "qa",
    "name": "Qatar",
    "currency": "QAR",
-   "taxYear": 2025,
+   "taxYear": 2026,
    "basis": "territorial",
    "rates": {
     "wages": 0.0,
@@ -24947,8 +25000,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
-   "edited": "2026-11-28",
+   "checked": "2026-12-28",
+   "edited": "2026-12-28",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -24998,9 +25051,9 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
-    "updated": "2026-11-28"
+    "updated": "2026-12-28"
    },
    "primarySources": 4,
    "sources": [
@@ -25008,19 +25061,19 @@
      "label": "Income Tax Law24/2018 and amendments, official explanatory edition",
      "url": "https://gta.gov.qa/assets/pdf/Income%20Tax%20Law%20EN%202024.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-28"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "2023 report: employee7%, monthly standard cap and grandfathered base",
      "url": "https://www.daman.gov.qa/Annual%20Reports/2023.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-28"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "Current entrepreneur programme requirements",
      "url": "https://www.moci.gov.qa/en/why-qatar",
      "tier": "primary",
-     "retrieved": "2026-11-28"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "Property residence privileges (official indexed guidance)",
@@ -25032,19 +25085,19 @@
      "label": "PwC Worldwide Tax Summaries - Qatar income determination",
      "url": "https://taxsummaries.pwc.com/qatar/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Qatar corporate other taxes",
      "url": "https://taxsummaries.pwc.com/qatar/corporate/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries - Qatar other taxes",
      "url": "https://taxsummaries.pwc.com/qatar/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     }
    ],
    "scenarios": {
@@ -25405,7 +25458,7 @@
    "slug": "ru",
    "name": "Russian Federation",
    "currency": "RUB",
-   "taxYear": 2025,
+   "taxYear": 2026,
    "basis": "worldwide",
    "rates": {
     "wages": 0.22,
@@ -25431,8 +25484,8 @@
     "PwC",
     "EY"
    ],
-   "checked": "2026-12-16",
-   "edited": "2026-11-16",
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-04-29",
    "tier": 1,
    "sourcePublishers": [
@@ -25477,17 +25530,17 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-11-16"
+    "updated": "2026-12-31"
    },
-   "primarySources": 11,
+   "primarySources": 21,
    "sources": [
     {
-     "label": "ФНС России — Налоги 2025, НДФЛ",
-     "url": "https://www.nalog.gov.ru/rn07/promo/new2025/",
+     "label": "ФНС России — Прогрессивная шкала НДФЛ в 2026 году",
+     "url": "https://www.nalog.gov.ru/rn64/news/activities_fts/16639359/",
      "tier": "primary",
-     "retrieved": "2026-11-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Federal Law No. 176-FZ of 12 July 2024 - Amendments to Tax Code",
@@ -25498,6 +25551,12 @@
     {
      "label": "ФНС России — Организации платят страховые взносы",
      "url": "https://www.nalog.gov.ru/rn77/yul/str_vznos/",
+     "tier": "primary",
+     "retrieved": "2026-11-16"
+    },
+    {
+     "label": "ФНС России — Налоги 2025, НДФЛ",
+     "url": "https://www.nalog.gov.ru/rn07/promo/new2025/",
      "tier": "primary",
      "retrieved": "2026-11-16"
     },
@@ -25524,22 +25583,16 @@
      "url": "https://www.nalog.gov.ru/rn77/taxation/taxes/ndfl/nalog_vichet/inv_vichet/",
      "tier": "primary",
      "retrieved": "2026-11-16"
-    },
-    {
-     "label": "ФНС России — Минимальные сроки владения недвижимостью",
-     "url": "https://www.nalog.gov.ru/rn50/news/activities_fts/16610918/",
-     "tier": "primary",
-     "retrieved": "2026-11-16"
     }
    ],
    "scenarios": {
     "nomad100kForeign": {
-     "tax": 17219,
-     "rate": 0.172193
+     "tax": 17264,
+     "rate": 0.172644
     },
     "nomad100kLocal": {
-     "tax": 17219,
-     "rate": 0.172193
+     "tax": 17264,
+     "rate": 0.172644
     },
     "salary100k": {
      "tax": 15607,
@@ -25556,20 +25609,20 @@
      "rate": 0.138398
     },
     "soleTrader150k": {
-     "tax": 26719,
-     "rate": 0.178129
+     "tax": 26764,
+     "rate": 0.178429
     },
     "salary250k": {
      "tax": 42773,
      "rate": 0.171091
     },
     "nomad300kForeign": {
-     "tax": 56385,
-     "rate": 0.18795
+     "tax": 56430,
+     "rate": 0.1881
     },
     "nomad300kLocal": {
-     "tax": 56385,
-     "rate": 0.18795
+     "tax": 56430,
+     "rate": 0.1881
     },
     "owner300k": {
      "tax": 44420,
@@ -26044,7 +26097,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
+   "checked": "2026-12-28",
    "edited": "2026-11-28",
    "verified": "2026-05-27",
    "tier": 2,
@@ -26072,7 +26125,7 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
     "updated": "2026-11-28"
    },
@@ -26082,43 +26135,43 @@
      "label": "Income Tax Act Schedule5, Act21of2022 rates from2023",
      "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/income-tax-act/schedule-5",
      "tier": "primary",
-     "retrieved": "2026-11-28"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/deductions",
      "tier": "secondary",
-     "retrieved": "2026-11-28"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia other taxes",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia income determination",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia income determination",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia taxes on personal income",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC Worldwide Tax Summaries: Saint lucia other taxes",
      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     }
    ],
    "scenarios": {
@@ -26789,7 +26842,7 @@
     "gainsLong": null,
     "dividends": 0.0,
     "interest": 0.0,
-    "rent": null,
+    "rent": 0.2,
     "crypto": null
    },
    "rateGrades": {
@@ -26798,7 +26851,7 @@
     "gainsShort": "secondary",
     "dividends": "secondary",
     "interest": "primary",
-    "rent": "none",
+    "rent": "secondary",
     "crypto": "none",
     "wealth": "secondary",
     "exit": "secondary"
@@ -26806,8 +26859,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
-   "edited": "2026-12-13",
+   "checked": "2026-12-28",
+   "edited": "2026-12-28",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -26850,9 +26903,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
-    "updated": "2026-12-13"
+    "updated": "2026-12-28"
    },
    "primarySources": 1,
    "sources": [
@@ -26860,25 +26913,31 @@
      "label": "ZATCA — ordinary bank accounts outside taxable activity",
      "url": "https://zatca.gov.sa/en/Pages/IncomeTax.aspx",
      "tier": "primary",
-     "retrieved": "2026-11-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC WWTS Saudi Arabia — social contributions",
      "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC WWTS Saudi Arabia — personal income",
      "url": "https://taxsummaries.pwc.com/saudi-arabia/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
     },
     {
      "label": "PwC WWTS Saudi Arabia — individual gains, wealth and resident withholding",
      "url": "https://taxsummaries.pwc.com/saudi-arabia",
      "tier": "secondary",
-     "retrieved": "2026-12-13"
+     "retrieved": "2026-12-28"
+    },
+    {
+     "label": "PwC WWTS Saudi Arabia — taxable natural-person business profit",
+     "url": "https://taxsummaries.pwc.com/saudi-arabia/corporate/taxes-on-corporate-income",
+     "tier": "secondary",
+     "retrieved": "2026-12-28"
     }
    ],
    "scenarios": {
@@ -26981,7 +27040,6 @@
    ],
    "unassessedRates": {
     "gainsLong": "Private/listed security versus business asset facts required",
-    "rent": "Taxpayer/activity and net business base required",
     "crypto": "Tax classification unresolved"
    },
    "conditionalRates": {
@@ -27027,8 +27085,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-12-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
@@ -27050,9 +27108,9 @@
    "precision": "low",
    "lastVerified": null,
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-12-14"
+    "updated": "2026-12-29"
    },
    "primarySources": 1,
    "sources": [
@@ -27060,7 +27118,7 @@
      "label": "PwC WWTS Senegal individual other taxes",
      "url": "https://taxsummaries.pwc.com/senegal/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Senegal CGI, annotated October 2025, articles 54, 66 and 168",
@@ -27072,7 +27130,7 @@
      "label": "PwC Worldwide Tax Summaries - Senegal individual taxes",
      "url": "https://taxsummaries.pwc.com/senegal/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC WWTS Senegal overview",
@@ -27084,7 +27142,7 @@
    "verificationStatus": "partial",
    "authoritativeRates": null,
    "calculationLimitations": [
-    "Crypto classification, self-employed social cover, family quotient, executive pension, variable sickness fund, minimum PIT, asset-specific gains and property charges remain unassessed. Standard wages use capped general IPRES and 6% employee medical coverage; standard bank deposits use 8%."
+    "Crypto classification, self-employed social cover, family quotient, executive pension, variable sickness fund, asset-specific gains and property charges remain unassessed. Standard wages use capped general IPRES, 6% employee medical coverage and MPIT; standard bank deposits use 8%."
    ],
    "candidateRuleDates": {
     "income_brackets": null,
@@ -27103,8 +27161,8 @@
     "nomad100kForeign": null,
     "nomad100kLocal": null,
     "salary100k": {
-     "tax": 38836,
-     "rate": 0.388363,
+     "tax": 38897,
+     "rate": 0.388973,
      "secondary": true
     },
     "portfolio100k": {
@@ -27116,8 +27174,8 @@
     "crypto50k": null,
     "soleTrader150k": null,
     "salary250k": {
-     "tax": 103336,
-     "rate": 0.413345,
+     "tax": 103397,
+     "rate": 0.413589,
      "secondary": true
     },
     "nomad300kForeign": null,
@@ -27139,8 +27197,8 @@
      "secondary": true
     },
     "salary1m": {
-     "tax": 425836,
-     "rate": 0.425836,
+     "tax": 425897,
+     "rate": 0.425897,
      "secondary": true
     },
     "portfolio1m": {
@@ -27389,7 +27447,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
+   "checked": "2026-12-28",
    "edited": "2026-12-13",
    "verified": "2026-04-29",
    "tier": 1,
@@ -27440,7 +27498,7 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
     "updated": "2026-12-13"
    },
@@ -28201,8 +28259,8 @@
    },
    "rateGrades": {
     "wages": "primary",
-    "gainsLong": "secondary",
-    "gainsShort": "secondary",
+    "gainsLong": "primary",
+    "gainsShort": "primary",
     "dividends": "secondary",
     "interest": "secondary",
     "rent": "secondary",
@@ -28213,15 +28271,15 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-11-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Ministry of Government Legislation (Korea)",
-    "Ministry of Health and Welfare (Korea)",
-    "Government National Pension Service (Korea)",
-    "National Tax Service"
+    "Government National Tax Service (Korea)",
+    "Government Ministry of Government Legislation (Korea)",
+    "Ministry of Health and Welfare (Korea)"
    ],
    "schedule": {
     "rate": 0.45,
@@ -28248,17 +28306,29 @@
    "precision": "high",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 9,
+   "primarySources": 11,
    "sources": [
     {
      "label": "소득세법 제55조 (세율) - 국가법령정보센터",
      "url": "https://www.law.go.kr/법령/소득세법/제55조",
      "tier": "primary",
      "retrieved": "2026-10-23"
+    },
+    {
+     "label": "National Tax Service — overseas-share gains calculation",
+     "url": "https://taxlaw.nts.go.kr/downloadPDFFile.do?fleId=300000000001047678&fleSn=923559#page=13",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "Local Tax Act art. 103-3(1)12(b) — foreign-share local capital-gains rate",
+     "url": "https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20260701&joAllCheck=Y&lsiSeq=282559#page=57",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
     },
     {
      "label": "보건복지부 - 국민연금 (연금보험료 부과 및 징수)",
@@ -28289,18 +28359,6 @@
      "url": "https://www.law.go.kr/법령/소득세법/제52조",
      "tier": "primary",
      "retrieved": "2026-10-23"
-    },
-    {
-     "label": "National Pension Service — standard monthly income ceilings",
-     "url": "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do?menuId=MN24001113&tab=tab5",
-     "tier": "primary",
-     "retrieved": "2026-11-14"
-    },
-    {
-     "label": "지방세법 제92조 (세율) - 국가법령정보센터",
-     "url": "https://www.law.go.kr/법령/지방세법/제92조",
-     "tier": "primary",
-     "retrieved": "2026-10-23"
     }
    ],
    "scenarios": {
@@ -28317,8 +28375,8 @@
      "rate": 0.25673
     },
     "portfolio100k": {
-     "tax": 1122,
-     "rate": 0.187,
+     "tax": 711,
+     "rate": 0.118418,
      "wealthTax": 0,
      "secondary": true
     },
@@ -28363,8 +28421,8 @@
      "rate": 0.459251
     },
     "portfolio1m": {
-     "tax": 11220,
-     "rate": 0.187,
+     "tax": 10809,
+     "rate": 0.180142,
      "wealthTax": 0,
      "secondary": true
     },
@@ -28373,19 +28431,18 @@
      "rate": 0.0
     },
     "portfolio5m": {
-     "tax": 56100,
-     "rate": 0.187,
+     "tax": 55689,
+     "rate": 0.185628,
      "wealthTax": 0,
      "secondary": true
     },
     "companySale": {
-     "tax": 2200000,
-     "rate": 0.22,
-     "secondary": true
+     "tax": 2199589,
+     "rate": 0.219959
     },
     "portfolio25m": {
-     "tax": 280500,
-     "rate": 0.187,
+     "tax": 280089,
+     "rate": 0.186726,
      "wealthTax": 0,
      "secondary": true
     }
@@ -28420,7 +28477,7 @@
     "exit": "primary"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-15",
+   "checked": "2026-12-30",
    "edited": "2026-12-15",
    "verified": "2026-04-29",
    "tier": 1,
@@ -28846,7 +28903,7 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "comprehensive": null,
     "updated": "2026-12-15"
    },
@@ -29193,26 +29250,23 @@
     "crypto": null
    },
    "rateGrades": {
-    "wages": "secondary",
-    "gainsLong": "secondary",
-    "gainsShort": "secondary",
+    "wages": "primary",
+    "gainsLong": "primary",
+    "gainsShort": "primary",
     "dividends": "primary",
-    "interest": "secondary",
-    "rent": "secondary",
+    "interest": "primary",
+    "rent": "primary",
     "crypto": "none",
     "wealth": "primary",
     "exit": "none"
    },
-   "secondaryPublishers": [
-    "EY"
-   ],
-   "checked": "2026-12-16",
-   "edited": "2026-12-16",
+   "secondaryPublishers": [],
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-05-27",
-   "tier": 2,
+   "tier": 1,
    "sourcePublishers": [
     "Belastingdienst Suriname",
-    "EY",
     "Government Belastingdienst Suriname",
     "Government (De Nationale Assemblée)"
    ],
@@ -29232,59 +29286,41 @@
    "precision": "low",
    "lastVerified": null,
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-12-16"
+    "updated": "2026-12-31"
    },
-   "primarySources": 5,
+   "primarySources": 4,
    "sources": [
     {
      "label": "Belastingdienst Suriname — Wet Vermogensbelasting 1944",
      "url": "https://belastingdienst.sr/wp-content/uploads/2024/10/Wet-Vermogensbelasting.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "EY Worldwide Personal Tax and Immigration Guide 2025 — Suriname",
-     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-guides/documents/en-gl-wptig-25-april-2025.pdf",
-     "tier": "secondary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "EY Worldwide Personal Tax and Immigration Guide 2025 — Suriname",
-     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-guides/documents/en-gl-wptig-25-april-2025.pdf#page=1482",
-     "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Belastingdienst Suriname — Inkomstenbelasting 1922, arts. 4, 6, 34 and 52e",
      "url": "https://belastingdienst.sr/wp-content/uploads/2024/10/Wet-Inkomstenbelasting.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
+    },
+    {
+     "label": "Belastingdienst Suriname — Income Tax Act article 7(1)(c)",
+     "url": "https://belastingdienst.sr/wp-content/uploads/2024/10/Wet-Inkomstenbelasting.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-31"
     },
     {
      "label": "National Assembly — Wet Algemeen Oudedagsvoorzieningsfonds arts. 19–20",
      "url": "https://www.dna.sr/media/4djpieiv/aov.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "Suriname Ministry of Finance — 2026 financial plan",
-     "url": "https://gov.sr/wp-content/uploads/2025/10/Financieel-JaarPlan-2026.pdf",
-     "tier": "primary",
-     "retrieved": "2026-12-16"
-    },
-    {
-     "label": "Rekenkamer — 2025 annual audit report",
-     "url": "https://www.rekenkamer.sr/rapporten-en-statistieken/rekenkamer-jaarverslagen?download=96%3Arekenkamerverslag-2025",
-     "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "verificationStatus": "partial",
    "authoritativeRates": null,
    "calculationLimitations": [
-    "EY 2025 confirms the resident income scale, worldwide income and ordinary private gain exemption. Business-asset gains remain taxable. The Income Tax Act makes domestic dividend withholding a credit; the Dutch official gazette states 25% for foreign-company dividends. Employee AOV is 4%, but mandatory APF pension, basic health and parental-leave employee shares depend on the employer arrangement; salary examples omit those variable premiums. A sole trader has mandatory APF coverage; the exact independent-worker premium remains unassessed. Crypto disposal classification remains unverified. Wealth tax needs an independently assessed statutory base."
+    "The Income Tax Act states the resident income scale, interest and rent inclusion, and ordinary private disposal exclusion. Business-asset gains remain taxable. Domestic dividend withholding is a credit; the Dutch official gazette states 25% for foreign-company dividends. Employee AOV is 4%, but APF pension, basic health and parental-leave employee shares depend on the employer arrangement; salary examples omit those variable premiums. A sole trader has mandatory APF coverage; its current premium remains unassessed. Crypto disposal classification remains unverified. Wealth tax needs an independently assessed statutory base."
    ],
    "candidateRuleDates": {
     "income_brackets": "2024-01-01",
@@ -29305,46 +29341,39 @@
     "nomad100kForeign": {
      "tax": 40238,
      "rate": 0.402384,
-     "incomplete": true,
-     "secondary": true
+     "incomplete": true
     },
     "nomad100kLocal": {
      "tax": 40238,
      "rate": 0.402384,
-     "incomplete": true,
-     "secondary": true
+     "incomplete": true
     },
     "salary100k": {
-     "tax": 38718,
-     "rate": 0.387184,
-     "incomplete": true,
-     "secondary": true
+     "tax": 38670,
+     "rate": 0.386699,
+     "incomplete": true
     },
     "portfolio100k": null,
     "crypto50k": null,
     "soleTrader150k": {
      "tax": 61238,
      "rate": 0.408256,
-     "incomplete": true,
-     "secondary": true
+     "incomplete": true
     },
     "salary250k": {
-     "tax": 99438,
-     "rate": 0.397754,
-     "incomplete": true,
-     "secondary": true
+     "tax": 99390,
+     "rate": 0.39756,
+     "incomplete": true
     },
     "nomad300kForeign": {
      "tax": 124238,
      "rate": 0.414128,
-     "incomplete": true,
-     "secondary": true
+     "incomplete": true
     },
     "nomad300kLocal": {
      "tax": 124238,
      "rate": 0.414128,
-     "incomplete": true,
-     "secondary": true
+     "incomplete": true
     },
     "owner300k": {
      "tax": 112238,
@@ -29356,18 +29385,16 @@
      "rate": 0.376477
     },
     "salary1m": {
-     "tax": 403038,
-     "rate": 0.403038,
-     "incomplete": true,
-     "secondary": true
+     "tax": 402990,
+     "rate": 0.40299,
+     "incomplete": true
     },
     "portfolio1m": null,
     "crypto1m": null,
     "portfolio5m": null,
     "companySale": {
      "tax": 0,
-     "rate": 0.0,
-     "secondary": true
+     "rate": 0.0
     },
     "portfolio25m": null
    },
@@ -29413,7 +29440,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-04-30",
    "tier": 2,
@@ -29522,7 +29549,7 @@
    "precision": "high",
    "lastVerified": "2026-04-30",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
@@ -29532,43 +29559,43 @@
      "label": "Skatteverket - Belopp och procent inkomstår 2026",
      "url": "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026/beloppochprocent2026kortversion.4.1522bf3f19aea8075ba21.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - State income tax 2026",
      "url": "https://www.skatteverket.se/privat/sjalvservice/svarpavanligafragor/inkomstavtjanst/privattjansteinkomsterfaq/narskamanbetalastatliginkomstskattochhurhogarden.5.10010ec103545f243e8000166.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - Letting a private house",
      "url": "https://www.skatteverket.se/hyrautbostad",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - Changed rules for closely held companies 2026",
      "url": "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/famansforetag/andradereglerfordelagareifamansforetaginforinkomstdeklarationen2027.4.4a54dc8b19aa6175a152359.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - Components of the 2026 owner dividend limit",
      "url": "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/famansforetag/andradereglerfordelagareifamansforetaginforinkomstdeklarationen2027.4.4a54dc8b19aa6175a152359.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - Dividends from a closely held company",
      "url": "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/famansforetag/utdelningochvinstfranfamansforetag.4.b1014b415f3321c0de27b1.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatteverket - Burial fee rates 2026",
      "url": "https://www.skatteverket.se/privat/skatter/arbeteochinkomst/askattsedelochskattetabeller/begravningsavgift.4.1ee2ea81054cf37b1c800030.html",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Skatt på investeringssparkonto",
@@ -29665,7 +29692,7 @@
    "slug": "ch",
    "name": "Switzerland",
    "currency": "CHF",
-   "taxYear": 2025,
+   "taxYear": 2026,
    "basis": "worldwide",
    "rates": {
     "wages": 0.1619,
@@ -29690,15 +29717,15 @@
     "PwC",
     "KPMG"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-11-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
     "Swiss Federal Tax Administration",
     "Swiss Confederation Fedlex",
-    "Swiss Federal Tax Administration (ESTV / FTA)",
-    "Government (ESTV)"
+    "Government Switzerland (ESTV)",
+    "Government Zurich"
    ],
    "schedule": {
     "rate": 0.115,
@@ -30328,11 +30355,11 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 11,
+   "primarySources": 13,
    "sources": [
     {
      "label": "Circular210 annex p3, 2025 single tariff",
@@ -30344,7 +30371,7 @@
      "label": "ESTV Form58c2026 single-filer federal tariff anchors and rounding",
      "url": "https://www.estv.admin.ch/dam/de/sd-web/gnde9CmEsalK/dbst-tairfe-58c-2026-dfi.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-09"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Circular220 dated22September2026, commencement2027-01-01, annex p4 single tariff",
@@ -30365,22 +30392,22 @@
      "retrieved": "2026-11-05"
     },
     {
+     "label": "ESTV Circular 5a/2026, DBG Article 20(1bis), qualified dividends",
+     "url": "https://www.estv.admin.ch/dam/de/sd-web/wojHNykY8Rwh/1-005a-DVS-2026-de.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
+     "label": "Zurich tax return instructions 2026, qualified private holdings",
+     "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/steuern-finanzen/steuern/natuerlichepersonen/2026/est-wegleitungen-uj/305%20Wegleitung%20ZH%202026%20UJ%20bf.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
      "label": "ESTV Steuerrechner — Einkommens- und Vermögenssteuer, Steuerjahr 2026: Tarife, Steuerfüsse und Abzüge der 26 Kantonshauptorte (Exportfunktionen) und Kontrollrechnungen des Rechners",
      "url": "https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax",
      "tier": "primary",
      "retrieved": "2026-11-05"
-    },
-    {
-     "label": "ESTV / SSK — Dossier Steuerinformationen: Die Vermögenssteuer natürlicher Personen",
-     "url": "https://www.estv2.admin.ch/stp/ds/d-vermoegenssteuer-np-de.pdf",
-     "tier": "primary",
-     "retrieved": "2026-09-30"
-    },
-    {
-     "label": "ESTV — Kryptowährungen: Besteuerung, payment tokens in private wealth",
-     "url": "https://www.estv.admin.ch/de/kryptowaehrungen-besteuerung",
-     "tier": "primary",
-     "retrieved": "2026-11-09"
     }
    ],
    "scenarios": {
@@ -31233,7 +31260,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
+   "checked": "2026-12-28",
    "edited": "2026-11-10",
    "verified": "2026-04-29",
    "tier": 2,
@@ -31283,7 +31310,7 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
     "updated": "2026-11-10"
    },
@@ -31475,7 +31502,7 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-31",
    "edited": "2026-11-16",
    "verified": "2026-05-27",
    "tier": 2,
@@ -31500,7 +31527,7 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
     "updated": "2026-11-16"
    },
@@ -31510,43 +31537,43 @@
      "label": "Finance Act21of2022,section8",
      "url": "https://www.ttparliament.org/wp-content/uploads/2022/11/a2022-21g.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "NIBTT 2026 earnings classes and contributions",
      "url": "https://www.nibtt.net/Contribution_Rates/NISContributions_20260105.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "IRD health surcharge",
      "url": "https://www.ird.gov.tt/health-surcharge",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Deductions and required supporting documents",
      "url": "https://www.ird.gov.tt/individual/deductions-and-required-supporting-documents",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC TT individual income tax",
      "url": "https://taxsummaries.pwc.com/trinidad-and-tobago/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC TT income determination",
      "url": "https://taxsummaries.pwc.com/trinidad-and-tobago/individual/income-determination",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "PwC TT other individual taxes",
      "url": "https://taxsummaries.pwc.com/trinidad-and-tobago/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "assessmentLimits": [
@@ -31826,7 +31853,7 @@
     "wages": 0.4,
     "gainsLong": null,
     "dividends": null,
-    "interest": 0.15,
+    "interest": 0.25,
     "rent": 0.4,
     "crypto": null
    },
@@ -31835,25 +31862,24 @@
     "gainsLong": "primary",
     "gainsShort": "primary",
     "dividends": "primary",
-    "interest": "secondary",
+    "interest": "primary",
     "rent": "secondary",
     "crypto": "secondary",
     "wealth": "primary",
     "exit": "secondary"
    },
    "secondaryPublishers": [
-    "PwC",
-    "Deloitte"
+    "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-12-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 2,
    "sourcePublishers": [
     "Gelir İdaresi Başkanlığı",
     "PwC",
-    "Sosyal Güvenlik Kurumu",
-    "Government of Türkiye — Resmî Gazete"
+    "Government — Gelir İdaresi Başkanlığı",
+    "Sosyal Güvenlik Kurumu"
    ],
    "schedule": {
     "rate": 0.4,
@@ -31881,23 +31907,23 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-12-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 7,
+   "primarySources": 8,
    "sources": [
     {
      "label": "GİB — Değerli Konut Vergisi Rehberi 2026",
      "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Degerli_Konut_Vergisi_Rehberi.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-10"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "PwC Worldwide Tax Summaries — Turkey, other taxes",
-     "url": "https://taxsummaries.pwc.com/turkey/individual/other-taxes",
+     "url": "https://taxsummaries.pwc.com/turkiye/individual/other-taxes",
      "tier": "secondary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "GİB — Gelir Vergisi Tarifesi 2025",
@@ -31909,7 +31935,7 @@
      "label": "GİB — Gelir Vergisi Tarifesi 2026",
      "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/gelir-vergisi-tarifeleri/gelir-vergisi-tarifesi-2026.pdf",
      "tier": "primary",
-     "retrieved": "2026-11-03"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "GIB 2026 other gains guide, section1.1.1, GVK repeated article80",
@@ -31924,16 +31950,16 @@
      "retrieved": "2026-11-03"
     },
     {
+     "label": "GİB — Geçici 67 Uygulaması Rehberi 2026, section 16",
+     "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Ffileadmin%2Fbeyannamerehberi%2F2026%2F2026_Gecici67.pdf",
+     "tier": "primary",
+     "retrieved": "2026-12-29"
+    },
+    {
      "label": "SGK — 2026 prime esas kazanç miktarları",
      "url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
      "tier": "primary",
      "retrieved": "2026-11-03"
-    },
-    {
-     "label": "Resmî Gazete — Law 7582 arts. 4 and 14",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260604-1.htm",
-     "tier": "primary",
-     "retrieved": "2026-12-14"
     }
    ],
    "scenarios": {
@@ -32021,13 +32047,13 @@
     "dividends": "primary",
     "interest": "primary",
     "rent": "primary",
-    "crypto": "none",
+    "crypto": "primary",
     "wealth": "primary",
     "exit": "none"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-14",
-   "edited": "2026-11-14",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
@@ -32039,7 +32065,7 @@
     "from": 0
    },
    "holdingMonths": 0,
-   "crypto": "capital_gains",
+   "crypto": "special",
    "regions": [],
    "regionsAdd": false,
    "imputation": false,
@@ -32050,59 +32076,59 @@
    "precision": "low",
    "lastVerified": null,
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-14"
+    "updated": "2026-12-29"
    },
-   "primarySources": 9,
+   "primarySources": 10,
    "sources": [
     {
      "label": "Mejlis Tax Code art. 192",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code art. 187(1)(l)",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code art. 184",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code art. 187(1)(t)",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code arts. 183–185",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code arts. 207–208",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Pension Insurance Law arts. 20 and 23",
      "url": "https://mejlis.gov.tm/single-law/218?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     },
     {
      "label": "Mejlis Tax Code art. 138",
      "url": "https://mejlis.gov.tm/single-code/10?lang=ru",
      "tier": "primary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "verificationStatus": "partial",
@@ -32183,7 +32209,7 @@
    "slug": "tc",
    "name": "Turks and Caicos Islands",
    "currency": "USD",
-   "taxYear": 2025,
+   "taxYear": 2026,
    "basis": "territorial",
    "rates": {
     "wages": 0.0,
@@ -32205,8 +32231,8 @@
     "exit": "none"
    },
    "secondaryPublishers": [],
-   "checked": "2026-12-16",
-   "edited": "2026-12-16",
+   "checked": "2026-12-31",
+   "edited": "2026-12-31",
    "verified": "2026-05-27",
    "tier": 1,
    "sourcePublishers": [
@@ -32230,9 +32256,9 @@
    "precision": "medium",
    "lastVerified": "2026-05-27",
    "review": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-31",
     "comprehensive": null,
-    "updated": "2026-12-16"
+    "updated": "2026-12-31"
    },
    "primarySources": 8,
    "sources": [
@@ -32240,49 +32266,49 @@
      "label": "Turks and Caicos Attorney General — 2021 Revised Laws",
      "url": "https://www.gov.tc/agc/2021-revised-laws",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Turks and Caicos Treasury — major revenue streams",
      "url": "https://treasury.gov.tc/revenue/streams",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "The Legal 500 — Turks and Caicos private client guide",
      "url": "https://www.legal500.com/guides/chapter/turks-caicos-private-client/",
      "tier": "secondary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "Invest TCI — named absent taxes (administrative guidance)",
      "url": "https://investturksandcaicos.tc/invest-tci-brochure/",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
      "label": "NIB — current ordinary employed-person guidance",
      "url": "https://www.tcinib.tc/contribution-rates/",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
-     "label": "National Insurance Contributions Regulations 3(3), 6(b); 2018 consolidation",
+     "label": "National Insurance (Contributions) Regulations 3(3), 6(b)",
      "url": "https://www.gov.tc/agc/component/edocman/17-09-national-insurance-ordinance-2/fdocument?Itemid=9999",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
-     "label": "NHIP Contributions Regulations 4(1)–(2), 6(b); 2021 consolidation",
+     "label": "National Health Insurance (Contributions) Regulations 4, 6",
      "url": "https://www.gov.tc/agc/component/edocman/08-10-national-health-insurance-ordinance-2/fdocument?Itemid=9999",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     },
     {
-     "label": "LN4/2024 — payment-time amendments, not new contribution rates",
-     "url": "https://www.gov.tc/agc/component/edocman/4-of-2024-national-health-insurance-contributions-amendment-regulations-2024/fdocument?Itemid=9999",
+     "label": "NHIB public notice — employee and employer shares",
+     "url": "https://tcinhip.tc/wp-content/uploads/2013/03/Public-Notice-Employers-to-pay-contributions-for-employees.pdf",
      "tier": "primary",
-     "retrieved": "2026-12-16"
+     "retrieved": "2026-12-31"
     }
    ],
    "scenarios": {
@@ -32370,7 +32396,7 @@
     }
    },
    "scenarioNotes": [
-    "TC sole-trader total is incomplete: NIB contribution is 10% in the 2025 profile year and 11% from 1 April 2026, applied to elected weekly income, not business profit. The example does not specify the election. NHIP normally adds USD 250 per month (USD 3,000 for a full year); a lower amount requires the Chief Executive Officer’s approval. Neither self-employed contribution is included in this subtotal."
+    "TC sole-trader total is incomplete: NIB contribution was 10% before 1 April 2026 and 11% from 1 April 2026, applied to elected weekly income, not business profit. The example does not specify the election. NHIP normally adds USD 250 per month (USD 3,000 for a full year); a lower amount requires the Chief Executive Officer’s approval. Neither self-employed contribution is included in this subtotal."
    ],
    "scenarioNotesAsWritten": []
   },
@@ -32820,8 +32846,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-13",
-   "edited": "2026-11-28",
+   "checked": "2026-12-28",
+   "edited": "2026-12-28",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
@@ -32856,11 +32882,11 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-28",
     "comprehensive": null,
-    "updated": "2026-11-28"
+    "updated": "2026-12-28"
    },
-   "primarySources": 9,
+   "primarySources": 10,
    "sources": [
     {
      "label": "GPSSA — Federal Law 57/2023, Articles 2, 4–5",
@@ -32917,6 +32943,12 @@
      "retrieved": "2026-11-03"
     },
     {
+     "label": "UAE Ministry of Finance — Small Business Relief extension",
+     "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+     "tier": "primary",
+     "retrieved": "2026-12-28"
+    },
+    {
      "label": "PwC WWTS - UAE Individual: Taxes on Personal Income",
      "url": "https://taxsummaries.pwc.com/united-arab-emirates/individual/taxes-on-personal-income",
      "tier": "secondary",
@@ -32943,12 +32975,6 @@
     {
      "label": "PwC WWTS UAE — ordinary corporate tax bands",
      "url": "https://taxsummaries.pwc.com/united-arab-emirates/corporate/taxes-on-corporate-income",
-     "tier": "secondary",
-     "retrieved": "2026-12-13"
-    },
-    {
-     "label": "PwC WWTS UAE — elective small business relief",
-     "url": "https://taxsummaries.pwc.com/united-arab-emirates/corporate/tax-credits-and-incentives",
      "tier": "secondary",
      "retrieved": "2026-12-13"
     },
@@ -33746,8 +33772,8 @@
    "secondaryPublishers": [
     "PwC"
    ],
-   "checked": "2026-12-14",
-   "edited": "2026-11-29",
+   "checked": "2026-12-29",
+   "edited": "2026-12-29",
    "verified": "2026-04-29",
    "tier": 2,
    "sourcePublishers": [
@@ -33789,9 +33815,9 @@
    "precision": "high",
    "lastVerified": "2026-04-29",
    "review": {
-    "checked": "2026-12-14",
+    "checked": "2026-12-29",
     "comprehensive": null,
-    "updated": "2026-11-29"
+    "updated": "2026-12-29"
    },
    "primarySources": 6,
    "sources": [
@@ -33841,7 +33867,7 @@
      "label": "PwC WWTS - Uruguay (Individual Personal Income)",
      "url": "https://taxsummaries.pwc.com/uruguay/individual/taxes-on-personal-income",
      "tier": "secondary",
-     "retrieved": "2026-11-14"
+     "retrieved": "2026-12-29"
     }
    ],
    "scenarios": {
@@ -35230,19 +35256,19 @@
  ],
  "methodology": {
   "profiles": 165,
-  "sources": 3163,
-  "sourcesPrimary": 2161,
-  "sourcesQuoted": 3005,
+  "sources": 3229,
+  "sourcesPrimary": 2204,
+  "sourcesQuoted": 3090,
   "countriesWithPrimary": 164,
-  "fields": 3727,
-  "fieldsPrimary": 2408,
-  "datedChanges": 591,
+  "fields": 3775,
+  "fieldsPrimary": 2467,
+  "datedChanges": 593,
   "countriesWithDatedChanges": 113,
-  "openNotes": 513,
+  "openNotes": 514,
   "oldestCheck": "2026-04-29",
   "newestCheck": "2026-10-23",
   "personas": 26,
-  "goldenCases": 1385
+  "goldenCases": 1450
  },
  "scenarioSet": {
   "items": [
@@ -36237,20 +36263,20 @@
    },
    "DE": {
     "portfolio5mPay250k": {
-     "tax": 187903,
-     "rate": 0.341641,
+     "tax": 188161,
+     "rate": 0.342111,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay250k": {
-     "tax": 504403,
-     "rate": 0.28823,
+     "tax": 504661,
+     "rate": 0.288378,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay1m": {
-     "tax": 857979,
-     "rate": 0.343192,
+     "tax": 858224,
+     "rate": 0.343289,
      "wealthTax": 0,
      "secondary": true
     }
@@ -36371,20 +36397,17 @@
     "portfolio5mPay250k": {
      "tax": 65616,
      "rate": 0.119301,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "portfolio25mPay250k": {
      "tax": 85616,
      "rate": 0.048923,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     },
     "portfolio25mPay1m": {
      "tax": 277053,
      "rate": 0.110821,
-     "wealthTax": 0,
-     "secondary": true
+     "wealthTax": 0
     }
    },
    "HK": {
@@ -37196,17 +37219,20 @@
     "portfolio5mPay250k": {
      "tax": 138812,
      "rate": 0.252386,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     },
     "portfolio25mPay250k": {
      "tax": 431403,
      "rate": 0.246516,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     },
     "portfolio25mPay1m": {
      "tax": 821312,
      "rate": 0.328525,
-     "wealthTax": 0
+     "wealthTax": 0,
+     "secondary": true
     }
    },
    "PS": {
@@ -37528,20 +37554,20 @@
    },
    "SN": {
     "portfolio5mPay250k": {
-     "tax": 181836,
-     "rate": 0.330612,
+     "tax": 181897,
+     "rate": 0.330722,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay250k": {
-     "tax": 495836,
-     "rate": 0.283335,
+     "tax": 495897,
+     "rate": 0.28337,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay1m": {
-     "tax": 818336,
-     "rate": 0.327335,
+     "tax": 818397,
+     "rate": 0.327359,
      "wealthTax": 0,
      "secondary": true
     }
@@ -37618,20 +37644,20 @@
    },
    "KR": {
     "portfolio5mPay250k": {
-     "tax": 146479,
-     "rate": 0.266326,
+     "tax": 146068,
+     "rate": 0.265578,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay250k": {
-     "tax": 370879,
-     "rate": 0.211931,
+     "tax": 370468,
+     "rate": 0.211696,
      "wealthTax": 0,
      "secondary": true
     },
     "portfolio25mPay1m": {
-     "tax": 739751,
-     "rate": 0.2959,
+     "tax": 739340,
+     "rate": 0.295736,
      "wealthTax": 0,
      "secondary": true
     }
